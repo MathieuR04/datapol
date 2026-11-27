@@ -1,4 +1,662 @@
 camara,num,proyecto,fecha,congresista_id,nombre,rol,sexo
+diputados,970,00970-2026-2031-CD,2026-11-27,168,"Colchado Huamani, Harvey Julio",autor,M
+diputados,970,00970-2026-2031-CD,2026-11-27,204,"Marcelo Salazar, José Miguel",coautor,M
+diputados,970,00970-2026-2031-CD,2026-11-27,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,970,00970-2026-2031-CD,2026-11-27,213,"Muedas Balbiese, César Augusto",coautor,M
+diputados,970,00970-2026-2031-CD,2026-11-27,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,970,00970-2026-2031-CD,2026-11-27,194,"Huilca Flores, Indira Isabel",coautor,F
+diputados,970,00970-2026-2031-CD,2026-11-27,156,"Buitrón Martínez, Freshman",coautor,M
+diputados,970,00970-2026-2031-CD,2026-11-27,203,"Manrique Olivera, Bernardino Jair",coautor,M
+diputados,969,00969-2026-2031-CD,2026-11-27,168,"Colchado Huamani, Harvey Julio",autor,M
+diputados,969,00969-2026-2031-CD,2026-11-27,204,"Marcelo Salazar, José Miguel",coautor,M
+diputados,969,00969-2026-2031-CD,2026-11-27,203,"Manrique Olivera, Bernardino Jair",coautor,M
+diputados,969,00969-2026-2031-CD,2026-11-27,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,969,00969-2026-2031-CD,2026-11-27,213,"Muedas Balbiese, César Augusto",coautor,M
+diputados,969,00969-2026-2031-CD,2026-11-27,156,"Buitrón Martínez, Freshman",coautor,M
+diputados,969,00969-2026-2031-CD,2026-11-27,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,969,00969-2026-2031-CD,2026-11-27,194,"Huilca Flores, Indira Isabel",coautor,F
+diputados,968,00968-2026-2031-CD,2026-11-27,168,"Colchado Huamani, Harvey Julio",autor,M
+diputados,968,00968-2026-2031-CD,2026-11-27,204,"Marcelo Salazar, José Miguel",coautor,M
+diputados,968,00968-2026-2031-CD,2026-11-27,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,968,00968-2026-2031-CD,2026-11-27,213,"Muedas Balbiese, César Augusto",coautor,M
+diputados,968,00968-2026-2031-CD,2026-11-27,203,"Manrique Olivera, Bernardino Jair",coautor,M
+diputados,968,00968-2026-2031-CD,2026-11-27,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,968,00968-2026-2031-CD,2026-11-27,156,"Buitrón Martínez, Freshman",coautor,M
+diputados,967,00967-2026-2031-CD,2026-11-27,168,"Colchado Huamani, Harvey Julio",autor,M
+diputados,967,00967-2026-2031-CD,2026-11-27,204,"Marcelo Salazar, José Miguel",coautor,M
+diputados,967,00967-2026-2031-CD,2026-11-27,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,967,00967-2026-2031-CD,2026-11-27,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,967,00967-2026-2031-CD,2026-11-27,203,"Manrique Olivera, Bernardino Jair",coautor,M
+diputados,967,00967-2026-2031-CD,2026-11-27,156,"Buitrón Martínez, Freshman",coautor,M
+diputados,967,00967-2026-2031-CD,2026-11-27,213,"Muedas Balbiese, César Augusto",coautor,M
+diputados,967,00967-2026-2031-CD,2026-11-27,194,"Huilca Flores, Indira Isabel",coautor,F
+diputados,966,00966-2026-2031-CD,2026-11-27,255,"Villanueva Calderón, Juan Amílcar",autor,M
+diputados,966,00966-2026-2031-CD,2026-11-27,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,966,00966-2026-2031-CD,2026-11-27,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,966,00966-2026-2031-CD,2026-11-27,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,966,00966-2026-2031-CD,2026-11-27,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,966,00966-2026-2031-CD,2026-11-27,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,966,00966-2026-2031-CD,2026-11-27,187,"Guevara Ramírez, Jessica Roxana",coautor,F
+diputados,966,00966-2026-2031-CD,2026-11-27,196,"Jibaja Ramos, Luis Ángel",coautor,M
+diputados,966,00966-2026-2031-CD,2026-11-27,225,"Pérez Alccahuaman, Jesús",coautor,M
+diputados,965,00965-2026-2031-CD,2026-11-27,255,"Villanueva Calderón, Juan Amílcar",autor,M
+diputados,965,00965-2026-2031-CD,2026-11-27,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,965,00965-2026-2031-CD,2026-11-27,187,"Guevara Ramírez, Jessica Roxana",coautor,F
+diputados,965,00965-2026-2031-CD,2026-11-27,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,965,00965-2026-2031-CD,2026-11-27,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,965,00965-2026-2031-CD,2026-11-27,225,"Pérez Alccahuaman, Jesús",coautor,M
+diputados,965,00965-2026-2031-CD,2026-11-27,196,"Jibaja Ramos, Luis Ángel",coautor,M
+diputados,965,00965-2026-2031-CD,2026-11-27,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,964,00964-2026-2031-CD,2026-11-27,255,"Villanueva Calderón, Juan Amílcar",autor,M
+diputados,964,00964-2026-2031-CD,2026-11-27,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,964,00964-2026-2031-CD,2026-11-27,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,964,00964-2026-2031-CD,2026-11-27,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,964,00964-2026-2031-CD,2026-11-27,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,964,00964-2026-2031-CD,2026-11-27,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,964,00964-2026-2031-CD,2026-11-27,187,"Guevara Ramírez, Jessica Roxana",coautor,F
+diputados,964,00964-2026-2031-CD,2026-11-27,225,"Pérez Alccahuaman, Jesús",coautor,M
+diputados,964,00964-2026-2031-CD,2026-11-27,196,"Jibaja Ramos, Luis Ángel",coautor,M
+diputados,963,00963-2026-2031-CD,2026-11-27,255,"Villanueva Calderón, Juan Amílcar",autor,M
+diputados,963,00963-2026-2031-CD,2026-11-27,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,963,00963-2026-2031-CD,2026-11-27,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,963,00963-2026-2031-CD,2026-11-27,187,"Guevara Ramírez, Jessica Roxana",coautor,F
+diputados,963,00963-2026-2031-CD,2026-11-27,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,963,00963-2026-2031-CD,2026-11-27,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,963,00963-2026-2031-CD,2026-11-27,225,"Pérez Alccahuaman, Jesús",coautor,M
+diputados,963,00963-2026-2031-CD,2026-11-27,196,"Jibaja Ramos, Luis Ángel",coautor,M
+diputados,963,00963-2026-2031-CD,2026-11-27,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,962,00962-2026-2031-CD,2026-11-27,174,"Duarte Patiño de Pezet, Carmen Georgina",autor,F
+diputados,962,00962-2026-2031-CD,2026-11-27,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,962,00962-2026-2031-CD,2026-11-27,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,962,00962-2026-2031-CD,2026-11-27,200,"Llaque Linares, Nora María",coautor,F
+diputados,962,00962-2026-2031-CD,2026-11-27,183,"García Huby, Fernando Alberto",coautor,M
+diputados,962,00962-2026-2031-CD,2026-11-27,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,962,00962-2026-2031-CD,2026-11-27,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,962,00962-2026-2031-CD,2026-11-27,195,"Isla Rojas, Azucena",coautor,F
+diputados,962,00962-2026-2031-CD,2026-11-27,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,962,00962-2026-2031-CD,2026-11-27,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,961,00961-2026-2031-CD,2026-11-27,238,"Samanez Gonzales Vigil, Jeenny Cristina",autor,F
+diputados,961,00961-2026-2031-CD,2026-11-27,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,961,00961-2026-2031-CD,2026-11-27,159,"Camargo Porta, Raúl Jesús",coautor,M
+diputados,961,00961-2026-2031-CD,2026-11-27,201,"López Letona, Heber",coautor,M
+diputados,961,00961-2026-2031-CD,2026-11-27,145,"Alvarón De la Cruz, Édgar Adrián",coautor,M
+diputados,961,00961-2026-2031-CD,2026-11-27,251,"Valqui Calderón, Demetrio Flavio",coautor,M
+diputados,961,00961-2026-2031-CD,2026-11-27,189,"Hancco Hancco, Dina Irene",coautor,F
+diputados,961,00961-2026-2031-CD,2026-11-27,144,"Albañil Carmona, Henry Antonio",coautor,M
+diputados,960,00960-2026-2031-CD,2026-11-26,142,"Aguirre Ramos, Marlon Alberto",autor,M
+diputados,960,00960-2026-2031-CD,2026-11-26,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,960,00960-2026-2031-CD,2026-11-26,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,960,00960-2026-2031-CD,2026-11-26,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,960,00960-2026-2031-CD,2026-11-26,223,"Peña Córdova, Olver",coautor,M
+diputados,959,00959-2026-2031-CD,2026-11-26,142,"Aguirre Ramos, Marlon Alberto",autor,M
+diputados,959,00959-2026-2031-CD,2026-11-26,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,959,00959-2026-2031-CD,2026-11-26,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,959,00959-2026-2031-CD,2026-11-26,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,959,00959-2026-2031-CD,2026-11-26,223,"Peña Córdova, Olver",coautor,M
+diputados,958,00958-2026-2031-CD,2026-11-26,142,"Aguirre Ramos, Marlon Alberto",autor,M
+diputados,958,00958-2026-2031-CD,2026-11-26,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,958,00958-2026-2031-CD,2026-11-26,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,958,00958-2026-2031-CD,2026-11-26,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,958,00958-2026-2031-CD,2026-11-26,223,"Peña Córdova, Olver",coautor,M
+diputados,957,00957-2026-2031-CD,2026-11-26,142,"Aguirre Ramos, Marlon Alberto",autor,M
+diputados,957,00957-2026-2031-CD,2026-11-26,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,957,00957-2026-2031-CD,2026-11-26,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,957,00957-2026-2031-CD,2026-11-26,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,957,00957-2026-2031-CD,2026-11-26,223,"Peña Córdova, Olver",coautor,M
+diputados,956,00956-2026-2031-CD,2026-11-26,164,"Chacón De Vettori, Cecilia Isabel",autor,F
+diputados,956,00956-2026-2031-CD,2026-11-26,245,"Takayama Jiménez, Liliana Milagros",coautor,F
+diputados,956,00956-2026-2031-CD,2026-11-26,153,"Beteta Rubín, Karina Juliza",coautor,F
+diputados,956,00956-2026-2031-CD,2026-11-26,199,"Leiva Baylón, Leticia Maruja",coautor,F
+diputados,956,00956-2026-2031-CD,2026-11-26,222,"Paucara Paxi, Carmela",coautor,F
+diputados,956,00956-2026-2031-CD,2026-11-26,221,"Patiño Urco, Ana Bertha",coautor,F
+diputados,955,00955-2026-2031-CD,2026-11-26,164,"Chacón De Vettori, Cecilia Isabel",autor,F
+diputados,955,00955-2026-2031-CD,2026-11-26,245,"Takayama Jiménez, Liliana Milagros",coautor,F
+diputados,955,00955-2026-2031-CD,2026-11-26,153,"Beteta Rubín, Karina Juliza",coautor,F
+diputados,955,00955-2026-2031-CD,2026-11-26,222,"Paucara Paxi, Carmela",coautor,F
+diputados,955,00955-2026-2031-CD,2026-11-26,199,"Leiva Baylón, Leticia Maruja",coautor,F
+diputados,955,00955-2026-2031-CD,2026-11-26,221,"Patiño Urco, Ana Bertha",coautor,F
+diputados,954,00954-2026-2031-CD,2026-11-26,241,"Silupú Inga, María Luisa",autor,F
+diputados,954,00954-2026-2031-CD,2026-11-26,211,"Meza Rivera, Flor de Jesús",coautor,F
+diputados,954,00954-2026-2031-CD,2026-11-26,182,"Gamarra Pita, Luzmila María del Carmen",coautor,F
+diputados,954,00954-2026-2031-CD,2026-11-26,229,"Pinasco Montenegro, Nary Benvinda",coautor,F
+diputados,954,00954-2026-2031-CD,2026-11-26,234,"Ramos Rosales, María Candelaria",coautor,F
+diputados,954,00954-2026-2031-CD,2026-11-26,101,"Revilla Villanueva, César Manuel",coautor,M
+diputados,953,00953-2026-2031-CD,2026-11-26,185,"Gonzales Delgado, Gabriel Robertino",autor,M
+diputados,953,00953-2026-2031-CD,2026-11-26,255,"Villanueva Calderón, Juan Amílcar",coautor,M
+diputados,953,00953-2026-2031-CD,2026-11-26,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,953,00953-2026-2031-CD,2026-11-26,142,"Aguirre Ramos, Marlon Alberto",coautor,M
+diputados,953,00953-2026-2031-CD,2026-11-26,220,"Paredes Navarro, Yenifer Noelia",coautor,F
+diputados,953,00953-2026-2031-CD,2026-11-26,187,"Guevara Ramírez, Jessica Roxana",coautor,F
+diputados,952,00952-2026-2031-CD,2026-11-26,195,"Isla Rojas, Azucena",autor,F
+diputados,952,00952-2026-2031-CD,2026-11-26,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,952,00952-2026-2031-CD,2026-11-26,253,"Varas Seguin, Daniel Jefferson",coautor,M
+diputados,952,00952-2026-2031-CD,2026-11-26,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,952,00952-2026-2031-CD,2026-11-26,178,"Fernández González, Svieta Valia",coautor,F
+diputados,952,00952-2026-2031-CD,2026-11-26,205,"Márquez Huanca, Analí",coautor,F
+diputados,951,00951-2026-2031-CD,2026-11-26,240,"Segura Figueroa, Gustavo Alexander",autor,M
+diputados,951,00951-2026-2031-CD,2026-11-26,171,"De Paz Lancho, Leo Miguel",coautor,M
+diputados,951,00951-2026-2031-CD,2026-11-26,151,"Baella Malca, José Isidro",coautor,M
+diputados,951,00951-2026-2031-CD,2026-11-26,128,"Zeballos Aponte, Jorge Arturo",coautor,M
+diputados,951,00951-2026-2031-CD,2026-11-26,197,"Krklec Torres, Frank",coautor,M
+diputados,951,00951-2026-2031-CD,2026-11-26,256,"Yalta Sotelo, Carlos Alberto",coautor,M
+diputados,951,00951-2026-2031-CD,2026-11-26,258,"Yonz Nuñez, Mady Verónica",coautor,F
+diputados,951,00951-2026-2031-CD,2026-11-26,148,"Aranda Vásquez, Christian",coautor,M
+diputados,950,00950-2026-2031-CD,2026-11-26,230,"Poma Huamani, Haydee Celinda",autor,F
+diputados,950,00950-2026-2031-CD,2026-11-26,178,"Fernández González, Svieta Valia",coautor,F
+diputados,950,00950-2026-2031-CD,2026-11-26,219,"Palomino Pacheco, Amalia Emilia",coautor,F
+diputados,950,00950-2026-2031-CD,2026-11-26,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,950,00950-2026-2031-CD,2026-11-26,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,950,00950-2026-2031-CD,2026-11-26,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,949,00949-2026-2031-CD,2026-11-26,158,"Cahuaza Mitivire, Oswar Elbis",autor,M
+diputados,949,00949-2026-2031-CD,2026-11-26,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,949,00949-2026-2031-CD,2026-11-26,219,"Palomino Pacheco, Amalia Emilia",coautor,F
+diputados,949,00949-2026-2031-CD,2026-11-26,178,"Fernández González, Svieta Valia",coautor,F
+diputados,949,00949-2026-2031-CD,2026-11-26,227,"Perez Quispe, Jessica Sadith",coautor,F
+diputados,949,00949-2026-2031-CD,2026-11-26,195,"Isla Rojas, Azucena",coautor,F
+diputados,948,00948-2026-2031-CD,2026-11-26,144,"Albañil Carmona, Henry Antonio",autor,M
+diputados,948,00948-2026-2031-CD,2026-11-26,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,948,00948-2026-2031-CD,2026-11-26,208,"Medina Stein, Andrea Dayna",coautor,F
+diputados,948,00948-2026-2031-CD,2026-11-26,176,"Eusebio Padilla, Arturo César",coautor,M
+diputados,948,00948-2026-2031-CD,2026-11-26,145,"Alvarón De la Cruz, Édgar Adrián",coautor,M
+diputados,948,00948-2026-2031-CD,2026-11-26,159,"Camargo Porta, Raúl Jesús",coautor,M
+diputados,947,00947-2026-2031-CD,2026-11-25,211,"Meza Rivera, Flor de Jesús",autor,F
+diputados,947,00947-2026-2031-CD,2026-11-25,234,"Ramos Rosales, María Candelaria",coautor,F
+diputados,947,00947-2026-2031-CD,2026-11-25,172,"Dodero Jovich, Pierangeli Daniela",coautor,F
+diputados,947,00947-2026-2031-CD,2026-11-25,173,"Domínguez Herrera, Carlos Alberto",coautor,M
+diputados,947,00947-2026-2031-CD,2026-11-25,237,"Salas Rivera, Alexander",coautor,M
+diputados,947,00947-2026-2031-CD,2026-11-25,169,"Columbus Murata, Diethell",coautor,M
+diputados,947,00947-2026-2031-CD,2026-11-25,229,"Pinasco Montenegro, Nary Benvinda",coautor,F
+diputados,946,00946-2026-2031-CD,2026-11-25,187,"Guevara Ramírez, Jessica Roxana",autor,F
+diputados,946,00946-2026-2031-CD,2026-11-25,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,946,00946-2026-2031-CD,2026-11-25,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,946,00946-2026-2031-CD,2026-11-25,255,"Villanueva Calderón, Juan Amílcar",coautor,M
+diputados,946,00946-2026-2031-CD,2026-11-25,248,"Tito Rojas, César Hugo",coautor,M
+diputados,945,00945-2026-2031-CD,2026-11-25,230,"Poma Huamani, Haydee Celinda",autor,F
+diputados,945,00945-2026-2031-CD,2026-11-25,248,"Tito Rojas, César Hugo",coautor,M
+diputados,945,00945-2026-2031-CD,2026-11-25,202,"Manay Pillaca, Alejandro José",coautor,M
+diputados,945,00945-2026-2031-CD,2026-11-25,195,"Isla Rojas, Azucena",coautor,F
+diputados,945,00945-2026-2031-CD,2026-11-25,219,"Palomino Pacheco, Amalia Emilia",coautor,F
+diputados,945,00945-2026-2031-CD,2026-11-25,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,945,00945-2026-2031-CD,2026-11-25,188,"Guillén Valencia, Héctor",coautor,M
+diputados,945,00945-2026-2031-CD,2026-11-25,255,"Villanueva Calderón, Juan Amílcar",coautor,M
+diputados,944,00944-2026-2031-CD,2026-11-25,176,"Eusebio Padilla, Arturo César",autor,M
+diputados,944,00944-2026-2031-CD,2026-11-25,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,944,00944-2026-2031-CD,2026-11-25,224,"Peralta Jorpa, Máximo",coautor,M
+diputados,944,00944-2026-2031-CD,2026-11-25,144,"Albañil Carmona, Henry Antonio",coautor,M
+diputados,944,00944-2026-2031-CD,2026-11-25,251,"Valqui Calderón, Demetrio Flavio",coautor,M
+diputados,944,00944-2026-2031-CD,2026-11-25,157,"Cabrera Nieto, Juan César",coautor,M
+diputados,943,00943-2026-2031-CD,2026-11-25,230,"Poma Huamani, Haydee Celinda",autor,F
+diputados,943,00943-2026-2031-CD,2026-11-25,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,943,00943-2026-2031-CD,2026-11-25,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,943,00943-2026-2031-CD,2026-11-25,202,"Manay Pillaca, Alejandro José",coautor,M
+diputados,943,00943-2026-2031-CD,2026-11-25,219,"Palomino Pacheco, Amalia Emilia",coautor,F
+diputados,943,00943-2026-2031-CD,2026-11-25,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,943,00943-2026-2031-CD,2026-11-25,195,"Isla Rojas, Azucena",coautor,F
+diputados,943,00943-2026-2031-CD,2026-11-25,188,"Guillén Valencia, Héctor",coautor,M
+diputados,943,00943-2026-2031-CD,2026-11-25,255,"Villanueva Calderón, Juan Amílcar",coautor,M
+diputados,942,00942-2026-2031-CD,2026-11-25,148,"Aranda Vásquez, Christian",autor,M
+diputados,942,00942-2026-2031-CD,2026-11-25,171,"De Paz Lancho, Leo Miguel",coautor,M
+diputados,942,00942-2026-2031-CD,2026-11-25,236,"Rocha Gallegos, Roxana María",coautor,F
+diputados,942,00942-2026-2031-CD,2026-11-25,206,"Martínez Paitan, Paola Isabel",coautor,F
+diputados,942,00942-2026-2031-CD,2026-11-25,151,"Baella Malca, José Isidro",coautor,M
+diputados,942,00942-2026-2031-CD,2026-11-25,258,"Yonz Nuñez, Mady Verónica",coautor,F
+diputados,942,00942-2026-2031-CD,2026-11-25,256,"Yalta Sotelo, Carlos Alberto",coautor,M
+diputados,942,00942-2026-2031-CD,2026-11-25,155,"Bravo Quispe, Aldo Antonio",coautor,M
+diputados,941,00941-2026-2031-CD,2026-11-25,211,"Meza Rivera, Flor de Jesús",autor,F
+diputados,941,00941-2026-2031-CD,2026-11-25,173,"Domínguez Herrera, Carlos Alberto",coautor,M
+diputados,941,00941-2026-2031-CD,2026-11-25,237,"Salas Rivera, Alexander",coautor,M
+diputados,941,00941-2026-2031-CD,2026-11-25,169,"Columbus Murata, Diethell",coautor,M
+diputados,941,00941-2026-2031-CD,2026-11-25,234,"Ramos Rosales, María Candelaria",coautor,F
+diputados,941,00941-2026-2031-CD,2026-11-25,172,"Dodero Jovich, Pierangeli Daniela",coautor,F
+diputados,941,00941-2026-2031-CD,2026-11-25,184,"Gatica Vega, Francisco Javier",coautor,M
+diputados,940,00940-2026-2031-CD,2026-11-25,206,"Martínez Paitan, Paola Isabel",autor,F
+diputados,940,00940-2026-2031-CD,2026-11-25,171,"De Paz Lancho, Leo Miguel",coautor,M
+diputados,940,00940-2026-2031-CD,2026-11-25,155,"Bravo Quispe, Aldo Antonio",coautor,M
+diputados,940,00940-2026-2031-CD,2026-11-25,258,"Yonz Nuñez, Mady Verónica",coautor,F
+diputados,940,00940-2026-2031-CD,2026-11-25,128,"Zeballos Aponte, Jorge Arturo",coautor,M
+diputados,940,00940-2026-2031-CD,2026-11-25,151,"Baella Malca, José Isidro",coautor,M
+diputados,940,00940-2026-2031-CD,2026-11-25,167,"Cipriani Thorne, Javier José María",coautor,M
+diputados,940,00940-2026-2031-CD,2026-11-25,148,"Aranda Vásquez, Christian",coautor,M
+diputados,939,00939-2026-2031-CD,2026-11-25,203,"Manrique Olivera, Bernardino Jair",autor,M
+diputados,939,00939-2026-2031-CD,2026-11-25,194,"Huilca Flores, Indira Isabel",coautor,F
+diputados,939,00939-2026-2031-CD,2026-11-25,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,939,00939-2026-2031-CD,2026-11-25,213,"Muedas Balbiese, César Augusto",coautor,M
+diputados,939,00939-2026-2031-CD,2026-11-25,168,"Colchado Huamani, Harvey Julio",coautor,M
+diputados,939,00939-2026-2031-CD,2026-11-25,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,938,00938-2026-2031-CD,2026-11-25,250,"Uribe Sáenz, Romina Alejandra",autor,F
+diputados,938,00938-2026-2031-CD,2026-11-25,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,938,00938-2026-2031-CD,2026-11-25,174,"Duarte Patiño de Pezet, Carmen Georgina",coautor,F
+diputados,938,00938-2026-2031-CD,2026-11-25,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,938,00938-2026-2031-CD,2026-11-25,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,938,00938-2026-2031-CD,2026-11-25,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,938,00938-2026-2031-CD,2026-11-25,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,938,00938-2026-2031-CD,2026-11-25,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,938,00938-2026-2031-CD,2026-11-25,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,937,00937-2026-2031-CD,2026-11-24,171,"De Paz Lancho, Leo Miguel",autor,M
+diputados,937,00937-2026-2031-CD,2026-11-24,236,"Rocha Gallegos, Roxana María",coautor,F
+diputados,937,00937-2026-2031-CD,2026-11-24,167,"Cipriani Thorne, Javier José María",coautor,M
+diputados,937,00937-2026-2031-CD,2026-11-24,258,"Yonz Nuñez, Mady Verónica",coautor,F
+diputados,937,00937-2026-2031-CD,2026-11-24,128,"Zeballos Aponte, Jorge Arturo",coautor,M
+diputados,937,00937-2026-2031-CD,2026-11-24,240,"Segura Figueroa, Gustavo Alexander",coautor,M
+diputados,937,00937-2026-2031-CD,2026-11-24,148,"Aranda Vásquez, Christian",coautor,M
+diputados,936,00936-2026-2031-CD,2026-11-24,159,"Camargo Porta, Raúl Jesús",autor,M
+diputados,936,00936-2026-2031-CD,2026-11-24,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,936,00936-2026-2031-CD,2026-11-24,207,"Masco Cáceres, Luis Aurelio",coautor,M
+diputados,936,00936-2026-2031-CD,2026-11-24,157,"Cabrera Nieto, Juan César",coautor,M
+diputados,936,00936-2026-2031-CD,2026-11-24,224,"Peralta Jorpa, Máximo",coautor,M
+diputados,936,00936-2026-2031-CD,2026-11-24,251,"Valqui Calderón, Demetrio Flavio",coautor,M
+diputados,936,00936-2026-2031-CD,2026-11-24,145,"Alvarón De la Cruz, Édgar Adrián",coautor,M
+diputados,936,00936-2026-2031-CD,2026-11-24,208,"Medina Stein, Andrea Dayna",coautor,F
+diputados,935,00935-2026-2031-CD,2026-11-24,206,"Martínez Paitan, Paola Isabel",autor,F
+diputados,935,00935-2026-2031-CD,2026-11-24,151,"Baella Malca, José Isidro",coautor,M
+diputados,935,00935-2026-2031-CD,2026-11-24,258,"Yonz Nuñez, Mady Verónica",coautor,F
+diputados,935,00935-2026-2031-CD,2026-11-24,171,"De Paz Lancho, Leo Miguel",coautor,M
+diputados,935,00935-2026-2031-CD,2026-11-24,16,"Bazán Calderón, Diego Alonso Fernando",coautor,M
+diputados,935,00935-2026-2031-CD,2026-11-24,128,"Zeballos Aponte, Jorge Arturo",coautor,M
+diputados,935,00935-2026-2031-CD,2026-11-24,167,"Cipriani Thorne, Javier José María",coautor,M
+diputados,935,00935-2026-2031-CD,2026-11-24,148,"Aranda Vásquez, Christian",coautor,M
+diputados,934,00934-2026-2031-CD,2026-11-24,219,"Palomino Pacheco, Amalia Emilia",autor,F
+diputados,934,00934-2026-2031-CD,2026-11-24,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,934,00934-2026-2031-CD,2026-11-24,202,"Manay Pillaca, Alejandro José",coautor,M
+diputados,934,00934-2026-2031-CD,2026-11-24,223,"Peña Córdova, Olver",coautor,M
+diputados,934,00934-2026-2031-CD,2026-11-24,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,934,00934-2026-2031-CD,2026-11-24,225,"Pérez Alccahuaman, Jesús",coautor,M
+diputados,933,00933-2026-2031-CD,2026-11-24,219,"Palomino Pacheco, Amalia Emilia",autor,F
+diputados,933,00933-2026-2031-CD,2026-11-24,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,933,00933-2026-2031-CD,2026-11-24,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,933,00933-2026-2031-CD,2026-11-24,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,933,00933-2026-2031-CD,2026-11-24,230,"Poma Huamani, Haydee Celinda",coautor,F
+diputados,933,00933-2026-2031-CD,2026-11-24,158,"Cahuaza Mitivire, Oswar Elbis",coautor,M
+diputados,932,00932-2026-2031-CD,2026-11-24,219,"Palomino Pacheco, Amalia Emilia",autor,F
+diputados,932,00932-2026-2031-CD,2026-11-24,220,"Paredes Navarro, Yenifer Noelia",coautor,F
+diputados,932,00932-2026-2031-CD,2026-11-24,225,"Pérez Alccahuaman, Jesús",coautor,M
+diputados,932,00932-2026-2031-CD,2026-11-24,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,932,00932-2026-2031-CD,2026-11-24,202,"Manay Pillaca, Alejandro José",coautor,M
+diputados,932,00932-2026-2031-CD,2026-11-24,248,"Tito Rojas, César Hugo",coautor,M
+diputados,932,00932-2026-2031-CD,2026-11-24,150,"Avendaño Vilca, Giannina Iris",coautor,F
+diputados,932,00932-2026-2031-CD,2026-11-24,223,"Peña Córdova, Olver",coautor,M
+diputados,932,00932-2026-2031-CD,2026-11-24,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,932,00932-2026-2031-CD,2026-11-24,230,"Poma Huamani, Haydee Celinda",coautor,F
+diputados,932,00932-2026-2031-CD,2026-11-24,178,"Fernández González, Svieta Valia",coautor,F
+diputados,932,00932-2026-2031-CD,2026-11-24,166,"Chipana Condori, Graciela",coautor,F
+diputados,932,00932-2026-2031-CD,2026-11-24,196,"Jibaja Ramos, Luis Ángel",coautor,M
+diputados,932,00932-2026-2031-CD,2026-11-24,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,932,00932-2026-2031-CD,2026-11-24,158,"Cahuaza Mitivire, Oswar Elbis",coautor,M
+diputados,931,00931-2026-2031-CD,2026-11-24,142,"Aguirre Ramos, Marlon Alberto",autor,M
+diputados,931,00931-2026-2031-CD,2026-11-24,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,931,00931-2026-2031-CD,2026-11-24,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,931,00931-2026-2031-CD,2026-11-24,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,931,00931-2026-2031-CD,2026-11-24,244,"Sulca Castillo, Pilar",coautor,F
+diputados,930,00930-2026-2031-CD,2026-11-24,219,"Palomino Pacheco, Amalia Emilia",autor,F
+diputados,930,00930-2026-2031-CD,2026-11-24,225,"Pérez Alccahuaman, Jesús",coautor,M
+diputados,930,00930-2026-2031-CD,2026-11-24,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,930,00930-2026-2031-CD,2026-11-24,230,"Poma Huamani, Haydee Celinda",coautor,F
+diputados,930,00930-2026-2031-CD,2026-11-24,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,930,00930-2026-2031-CD,2026-11-24,158,"Cahuaza Mitivire, Oswar Elbis",coautor,M
+diputados,929,00929-2026-2031-CD,2026-11-24,242,"Sonco Villanueva, Helard Bladimir",autor,M
+diputados,929,00929-2026-2031-CD,2026-11-24,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,929,00929-2026-2031-CD,2026-11-24,149,"Arminta Valencia, Marleny Bibiana",coautor,F
+diputados,929,00929-2026-2031-CD,2026-11-24,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,929,00929-2026-2031-CD,2026-11-24,204,"Marcelo Salazar, José Miguel",coautor,M
+diputados,928,00928-2026-2031-CD,2026-11-24,142,"Aguirre Ramos, Marlon Alberto",autor,M
+diputados,928,00928-2026-2031-CD,2026-11-24,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,928,00928-2026-2031-CD,2026-11-24,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,928,00928-2026-2031-CD,2026-11-24,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,928,00928-2026-2031-CD,2026-11-24,244,"Sulca Castillo, Pilar",coautor,F
+diputados,927,00927-2026-2031-CD,2026-11-24,175,"Espinoza Huillca, Edwin",autor,M
+diputados,927,00927-2026-2031-CD,2026-11-24,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,927,00927-2026-2031-CD,2026-11-24,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,927,00927-2026-2031-CD,2026-11-24,212,"Molina Soto, Nathaly Milagros",coautor,F
+diputados,927,00927-2026-2031-CD,2026-11-24,174,"Duarte Patiño de Pezet, Carmen Georgina",coautor,F
+diputados,927,00927-2026-2031-CD,2026-11-24,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,926,00926-2026-2031-CD,2026-11-24,195,"Isla Rojas, Azucena",autor,F
+diputados,926,00926-2026-2031-CD,2026-11-24,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,926,00926-2026-2031-CD,2026-11-24,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,926,00926-2026-2031-CD,2026-11-24,181,"Flores Valdizan, Marco Antonio",coautor,M
+diputados,926,00926-2026-2031-CD,2026-11-24,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,926,00926-2026-2031-CD,2026-11-24,253,"Varas Seguin, Daniel Jefferson",coautor,M
+diputados,926,00926-2026-2031-CD,2026-11-24,178,"Fernández González, Svieta Valia",coautor,F
+diputados,926,00926-2026-2031-CD,2026-11-24,188,"Guillén Valencia, Héctor",coautor,M
+diputados,925,00925-2026-2031-CD,2026-11-24,195,"Isla Rojas, Azucena",autor,F
+diputados,925,00925-2026-2031-CD,2026-11-24,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,925,00925-2026-2031-CD,2026-11-24,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,925,00925-2026-2031-CD,2026-11-24,181,"Flores Valdizan, Marco Antonio",coautor,M
+diputados,925,00925-2026-2031-CD,2026-11-24,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,925,00925-2026-2031-CD,2026-11-24,253,"Varas Seguin, Daniel Jefferson",coautor,M
+diputados,925,00925-2026-2031-CD,2026-11-24,188,"Guillén Valencia, Héctor",coautor,M
+diputados,925,00925-2026-2031-CD,2026-11-24,178,"Fernández González, Svieta Valia",coautor,F
+diputados,924,00924-2026-2031-CD,2026-11-24,195,"Isla Rojas, Azucena",autor,F
+diputados,924,00924-2026-2031-CD,2026-11-24,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,924,00924-2026-2031-CD,2026-11-24,243,"Soto Ferrari, Luz Mérida",coautor,F
+diputados,924,00924-2026-2031-CD,2026-11-24,181,"Flores Valdizan, Marco Antonio",coautor,M
+diputados,924,00924-2026-2031-CD,2026-11-24,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,924,00924-2026-2031-CD,2026-11-24,253,"Varas Seguin, Daniel Jefferson",coautor,M
+diputados,924,00924-2026-2031-CD,2026-11-24,178,"Fernández González, Svieta Valia",coautor,F
+diputados,924,00924-2026-2031-CD,2026-11-24,188,"Guillén Valencia, Héctor",coautor,M
+diputados,923,00923-2026-2031-CD,2026-11-23,142,"Aguirre Ramos, Marlon Alberto",autor,M
+diputados,923,00923-2026-2031-CD,2026-11-23,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,923,00923-2026-2031-CD,2026-11-23,244,"Sulca Castillo, Pilar",coautor,F
+diputados,923,00923-2026-2031-CD,2026-11-23,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,923,00923-2026-2031-CD,2026-11-23,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,922,00922-2026-2031-CD,2026-11-23,240,"Segura Figueroa, Gustavo Alexander",autor,M
+diputados,922,00922-2026-2031-CD,2026-11-23,236,"Rocha Gallegos, Roxana María",coautor,F
+diputados,922,00922-2026-2031-CD,2026-11-23,155,"Bravo Quispe, Aldo Antonio",coautor,M
+diputados,922,00922-2026-2031-CD,2026-11-23,151,"Baella Malca, José Isidro",coautor,M
+diputados,922,00922-2026-2031-CD,2026-11-23,256,"Yalta Sotelo, Carlos Alberto",coautor,M
+diputados,922,00922-2026-2031-CD,2026-11-23,148,"Aranda Vásquez, Christian",coautor,M
+diputados,922,00922-2026-2031-CD,2026-11-23,258,"Yonz Nuñez, Mady Verónica",coautor,F
+diputados,922,00922-2026-2031-CD,2026-11-23,167,"Cipriani Thorne, Javier José María",coautor,M
+diputados,922,00922-2026-2031-CD,2026-11-23,171,"De Paz Lancho, Leo Miguel",coautor,M
+diputados,921,00921-2026-2031-CD,2026-11-23,168,"Colchado Huamani, Harvey Julio",autor,M
+diputados,921,00921-2026-2031-CD,2026-11-23,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,921,00921-2026-2031-CD,2026-11-23,194,"Huilca Flores, Indira Isabel",coautor,F
+diputados,921,00921-2026-2031-CD,2026-11-23,213,"Muedas Balbiese, César Augusto",coautor,M
+diputados,921,00921-2026-2031-CD,2026-11-23,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,921,00921-2026-2031-CD,2026-11-23,156,"Buitrón Martínez, Freshman",coautor,M
+diputados,920,00920-2026-2031-CD,2026-11-23,168,"Colchado Huamani, Harvey Julio",autor,M
+diputados,920,00920-2026-2031-CD,2026-11-23,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,920,00920-2026-2031-CD,2026-11-23,194,"Huilca Flores, Indira Isabel",coautor,F
+diputados,920,00920-2026-2031-CD,2026-11-23,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,920,00920-2026-2031-CD,2026-11-23,213,"Muedas Balbiese, César Augusto",coautor,M
+diputados,920,00920-2026-2031-CD,2026-11-23,156,"Buitrón Martínez, Freshman",coautor,M
+diputados,919,00919-2026-2031-CD,2026-11-23,191,"Holguín Aguirre, James Arturo",autor,M
+diputados,919,00919-2026-2031-CD,2026-11-23,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,919,00919-2026-2031-CD,2026-11-23,202,"Manay Pillaca, Alejandro José",coautor,M
+diputados,919,00919-2026-2031-CD,2026-11-23,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,919,00919-2026-2031-CD,2026-11-23,248,"Tito Rojas, César Hugo",coautor,M
+diputados,919,00919-2026-2031-CD,2026-11-23,205,"Márquez Huanca, Analí",coautor,F
+diputados,919,00919-2026-2031-CD,2026-11-23,255,"Villanueva Calderón, Juan Amílcar",coautor,M
+diputados,919,00919-2026-2031-CD,2026-11-23,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,919,00919-2026-2031-CD,2026-11-23,219,"Palomino Pacheco, Amalia Emilia",coautor,F
+diputados,919,00919-2026-2031-CD,2026-11-23,196,"Jibaja Ramos, Luis Ángel",coautor,M
+diputados,918,00918-2026-2031-CD,2026-11-23,168,"Colchado Huamani, Harvey Julio",autor,M
+diputados,918,00918-2026-2031-CD,2026-11-23,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,918,00918-2026-2031-CD,2026-11-23,156,"Buitrón Martínez, Freshman",coautor,M
+diputados,918,00918-2026-2031-CD,2026-11-23,194,"Huilca Flores, Indira Isabel",coautor,F
+diputados,918,00918-2026-2031-CD,2026-11-23,204,"Marcelo Salazar, José Miguel",coautor,M
+diputados,918,00918-2026-2031-CD,2026-11-23,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,917,00917-2026-2031-CD,2026-11-23,191,"Holguín Aguirre, James Arturo",autor,M
+diputados,917,00917-2026-2031-CD,2026-11-23,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,917,00917-2026-2031-CD,2026-11-23,255,"Villanueva Calderón, Juan Amílcar",coautor,M
+diputados,917,00917-2026-2031-CD,2026-11-23,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,917,00917-2026-2031-CD,2026-11-23,196,"Jibaja Ramos, Luis Ángel",coautor,M
+diputados,917,00917-2026-2031-CD,2026-11-23,219,"Palomino Pacheco, Amalia Emilia",coautor,F
+diputados,917,00917-2026-2031-CD,2026-11-23,202,"Manay Pillaca, Alejandro José",coautor,M
+diputados,917,00917-2026-2031-CD,2026-11-23,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,917,00917-2026-2031-CD,2026-11-23,248,"Tito Rojas, César Hugo",coautor,M
+diputados,917,00917-2026-2031-CD,2026-11-23,205,"Márquez Huanca, Analí",coautor,F
+diputados,916,00916-2026-2031-CD,2026-11-23,191,"Holguín Aguirre, James Arturo",autor,M
+diputados,916,00916-2026-2031-CD,2026-11-23,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,916,00916-2026-2031-CD,2026-11-23,202,"Manay Pillaca, Alejandro José",coautor,M
+diputados,916,00916-2026-2031-CD,2026-11-23,255,"Villanueva Calderón, Juan Amílcar",coautor,M
+diputados,916,00916-2026-2031-CD,2026-11-23,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
+diputados,916,00916-2026-2031-CD,2026-11-23,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,916,00916-2026-2031-CD,2026-11-23,248,"Tito Rojas, César Hugo",coautor,M
+diputados,916,00916-2026-2031-CD,2026-11-23,196,"Jibaja Ramos, Luis Ángel",coautor,M
+diputados,916,00916-2026-2031-CD,2026-11-23,205,"Márquez Huanca, Analí",coautor,F
+diputados,916,00916-2026-2031-CD,2026-11-23,219,"Palomino Pacheco, Amalia Emilia",coautor,F
+diputados,915,00915-2026-2031-CD,2026-11-23,157,"Cabrera Nieto, Juan César",autor,M
+diputados,915,00915-2026-2031-CD,2026-11-23,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,915,00915-2026-2031-CD,2026-11-23,208,"Medina Stein, Andrea Dayna",coautor,F
+diputados,915,00915-2026-2031-CD,2026-11-23,159,"Camargo Porta, Raúl Jesús",coautor,M
+diputados,915,00915-2026-2031-CD,2026-11-23,251,"Valqui Calderón, Demetrio Flavio",coautor,M
+diputados,914,00914-2026-2031-CD,2026-11-23,194,"Huilca Flores, Indira Isabel",autor,F
+diputados,914,00914-2026-2031-CD,2026-11-23,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,914,00914-2026-2031-CD,2026-11-23,179,"Fernandez Nina, Nery Rodolfo",coautor,M
+diputados,914,00914-2026-2031-CD,2026-11-23,168,"Colchado Huamani, Harvey Julio",coautor,M
+diputados,914,00914-2026-2031-CD,2026-11-23,156,"Buitrón Martínez, Freshman",coautor,M
+diputados,914,00914-2026-2031-CD,2026-11-23,213,"Muedas Balbiese, César Augusto",coautor,M
+diputados,914,00914-2026-2031-CD,2026-11-23,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,914,00914-2026-2031-CD,2026-11-23,183,"García Huby, Fernando Alberto",coautor,M
+diputados,914,00914-2026-2031-CD,2026-11-23,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,914,00914-2026-2031-CD,2026-11-23,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,914,00914-2026-2031-CD,2026-11-23,174,"Duarte Patiño de Pezet, Carmen Georgina",coautor,F
+diputados,914,00914-2026-2031-CD,2026-11-23,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,914,00914-2026-2031-CD,2026-11-23,150,"Avendaño Vilca, Giannina Iris",coautor,F
+diputados,914,00914-2026-2031-CD,2026-11-23,219,"Palomino Pacheco, Amalia Emilia",coautor,F
+diputados,914,00914-2026-2031-CD,2026-11-23,178,"Fernández González, Svieta Valia",coautor,F
+diputados,913,00913-2026-2031-CD,2026-11-23,171,"De Paz Lancho, Leo Miguel",autor,M
+diputados,913,00913-2026-2031-CD,2026-11-23,236,"Rocha Gallegos, Roxana María",coautor,F
+diputados,913,00913-2026-2031-CD,2026-11-23,258,"Yonz Nuñez, Mady Verónica",coautor,F
+diputados,913,00913-2026-2031-CD,2026-11-23,128,"Zeballos Aponte, Jorge Arturo",coautor,M
+diputados,913,00913-2026-2031-CD,2026-11-23,148,"Aranda Vásquez, Christian",coautor,M
+diputados,913,00913-2026-2031-CD,2026-11-23,167,"Cipriani Thorne, Javier José María",coautor,M
+diputados,913,00913-2026-2031-CD,2026-11-23,155,"Bravo Quispe, Aldo Antonio",coautor,M
+diputados,913,00913-2026-2031-CD,2026-11-23,206,"Martínez Paitan, Paola Isabel",coautor,F
+diputados,912,00912-2026-2031-CD,2026-11-23,194,"Huilca Flores, Indira Isabel",autor,F
+diputados,912,00912-2026-2031-CD,2026-11-23,210,"Meneses Crispin, Ángel Renato",coautor,M
+diputados,912,00912-2026-2031-CD,2026-11-23,168,"Colchado Huamani, Harvey Julio",coautor,M
+diputados,912,00912-2026-2031-CD,2026-11-23,192,"Holguín Loaiza, César Augusto",coautor,M
+diputados,912,00912-2026-2031-CD,2026-11-23,156,"Buitrón Martínez, Freshman",coautor,M
+diputados,912,00912-2026-2031-CD,2026-11-23,213,"Muedas Balbiese, César Augusto",coautor,M
+diputados,911,00911-2026-2031-CD,2026-11-23,160,"Castrejon Fernandez, Segundo Juan",autor,M
+diputados,911,00911-2026-2031-CD,2026-11-23,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,911,00911-2026-2031-CD,2026-11-23,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,911,00911-2026-2031-CD,2026-11-23,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,911,00911-2026-2031-CD,2026-11-23,212,"Molina Soto, Nathaly Milagros",coautor,F
+diputados,911,00911-2026-2031-CD,2026-11-23,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,911,00911-2026-2031-CD,2026-11-23,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,911,00911-2026-2031-CD,2026-11-23,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,910,00910-2026-2031-CD,2026-11-23,159,"Camargo Porta, Raúl Jesús",autor,M
+diputados,910,00910-2026-2031-CD,2026-11-23,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,910,00910-2026-2031-CD,2026-11-23,144,"Albañil Carmona, Henry Antonio",coautor,M
+diputados,910,00910-2026-2031-CD,2026-11-23,251,"Valqui Calderón, Demetrio Flavio",coautor,M
+diputados,910,00910-2026-2031-CD,2026-11-23,145,"Alvarón De la Cruz, Édgar Adrián",coautor,M
+diputados,910,00910-2026-2031-CD,2026-11-23,208,"Medina Stein, Andrea Dayna",coautor,F
+diputados,909,00909-2026-2031-CD,2026-11-20,175,"Espinoza Huillca, Edwin",autor,M
+diputados,909,00909-2026-2031-CD,2026-11-20,212,"Molina Soto, Nathaly Milagros",coautor,F
+diputados,909,00909-2026-2031-CD,2026-11-20,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,909,00909-2026-2031-CD,2026-11-20,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,909,00909-2026-2031-CD,2026-11-20,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,909,00909-2026-2031-CD,2026-11-20,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,908,00908-2026-2031-CD,2026-11-20,159,"Camargo Porta, Raúl Jesús",autor,M
+diputados,908,00908-2026-2031-CD,2026-11-20,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,908,00908-2026-2031-CD,2026-11-20,144,"Albañil Carmona, Henry Antonio",coautor,M
+diputados,908,00908-2026-2031-CD,2026-11-20,251,"Valqui Calderón, Demetrio Flavio",coautor,M
+diputados,908,00908-2026-2031-CD,2026-11-20,145,"Alvarón De la Cruz, Édgar Adrián",coautor,M
+diputados,908,00908-2026-2031-CD,2026-11-20,157,"Cabrera Nieto, Juan César",coautor,M
+diputados,907,00907-2026-2031-CD,2026-11-20,202,"Manay Pillaca, Alejandro José",autor,M
+diputados,907,00907-2026-2031-CD,2026-11-20,219,"Palomino Pacheco, Amalia Emilia",coautor,F
+diputados,907,00907-2026-2031-CD,2026-11-20,226,"Pérez Mallqui, Julián Luis",coautor,M
+diputados,907,00907-2026-2031-CD,2026-11-20,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,907,00907-2026-2031-CD,2026-11-20,188,"Guillén Valencia, Héctor",coautor,M
+diputados,907,00907-2026-2031-CD,2026-11-20,225,"Pérez Alccahuaman, Jesús",coautor,M
+diputados,907,00907-2026-2031-CD,2026-11-20,248,"Tito Rojas, César Hugo",coautor,M
+diputados,907,00907-2026-2031-CD,2026-11-20,230,"Poma Huamani, Haydee Celinda",coautor,F
+diputados,907,00907-2026-2031-CD,2026-11-20,244,"Sulca Castillo, Pilar",adherente,F
+diputados,906,00906-2026-2031-CD,2026-11-20,190,"Hirache Pizarro, Gloria Charito",autor,F
+diputados,906,00906-2026-2031-CD,2026-11-20,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,906,00906-2026-2031-CD,2026-11-20,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,906,00906-2026-2031-CD,2026-11-20,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,906,00906-2026-2031-CD,2026-11-20,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,906,00906-2026-2031-CD,2026-11-20,177,"Fernandez de la Torre, Hilda Judit",coautor,F
+diputados,906,00906-2026-2031-CD,2026-11-20,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,906,00906-2026-2031-CD,2026-11-20,200,"Llaque Linares, Nora María",coautor,F
+diputados,906,00906-2026-2031-CD,2026-11-20,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,906,00906-2026-2031-CD,2026-11-20,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,906,00906-2026-2031-CD,2026-11-20,183,"García Huby, Fernando Alberto",coautor,M
+diputados,906,00906-2026-2031-CD,2026-11-20,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,905,00905-2026-2031-CD,2026-11-20,198,"Lavado Valdivia, Marino Teófilo",autor,M
+diputados,905,00905-2026-2031-CD,2026-11-20,187,"Guevara Ramírez, Jessica Roxana",coautor,F
+diputados,905,00905-2026-2031-CD,2026-11-20,223,"Peña Córdova, Olver",coautor,M
+diputados,905,00905-2026-2031-CD,2026-11-20,255,"Villanueva Calderón, Juan Amílcar",coautor,M
+diputados,905,00905-2026-2031-CD,2026-11-20,218,"Palomino Casavilca, Catherin Norma",coautor,F
+diputados,904,00904-2026-2031-CD,2026-11-20,196,"Jibaja Ramos, Luis Ángel",autor,M
+diputados,904,00904-2026-2031-CD,2026-11-20,255,"Villanueva Calderón, Juan Amílcar",coautor,M
+diputados,904,00904-2026-2031-CD,2026-11-20,188,"Guillén Valencia, Héctor",coautor,M
+diputados,904,00904-2026-2031-CD,2026-11-20,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,904,00904-2026-2031-CD,2026-11-20,223,"Peña Córdova, Olver",coautor,M
+diputados,903,00903-2026-2031-CD,2026-11-20,261,"Zunini Yerren, Ernesto Alonzo",autor,M
+diputados,903,00903-2026-2031-CD,2026-11-20,196,"Jibaja Ramos, Luis Ángel",coautor,M
+diputados,903,00903-2026-2031-CD,2026-11-20,205,"Márquez Huanca, Analí",coautor,F
+diputados,903,00903-2026-2031-CD,2026-11-20,195,"Isla Rojas, Azucena",coautor,F
+diputados,903,00903-2026-2031-CD,2026-11-20,198,"Lavado Valdivia, Marino Teófilo",coautor,M
+diputados,903,00903-2026-2031-CD,2026-11-20,225,"Pérez Alccahuaman, Jesús",coautor,M
+diputados,903,00903-2026-2031-CD,2026-11-20,158,"Cahuaza Mitivire, Oswar Elbis",coautor,M
+diputados,903,00903-2026-2031-CD,2026-11-20,246,"Tapullima Insapillo, Jacqueline Viviana",coautor,F
+diputados,903,00903-2026-2031-CD,2026-11-20,166,"Chipana Condori, Graciela",coautor,F
+diputados,902,00902-2026-2031-CD,2026-11-20,193,"Huaman Cornejo, Miguel Félix",autor,M
+diputados,902,00902-2026-2031-CD,2026-11-20,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,902,00902-2026-2031-CD,2026-11-20,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,902,00902-2026-2031-CD,2026-11-20,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,902,00902-2026-2031-CD,2026-11-20,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,902,00902-2026-2031-CD,2026-11-20,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,902,00902-2026-2031-CD,2026-11-20,200,"Llaque Linares, Nora María",coautor,F
+diputados,902,00902-2026-2031-CD,2026-11-20,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,902,00902-2026-2031-CD,2026-11-20,183,"García Huby, Fernando Alberto",coautor,M
+diputados,902,00902-2026-2031-CD,2026-11-20,177,"Fernandez de la Torre, Hilda Judit",coautor,F
+diputados,901,00901-2026-2031-CD,2026-11-20,193,"Huaman Cornejo, Miguel Félix",autor,M
+diputados,901,00901-2026-2031-CD,2026-11-20,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,901,00901-2026-2031-CD,2026-11-20,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,901,00901-2026-2031-CD,2026-11-20,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,901,00901-2026-2031-CD,2026-11-20,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,901,00901-2026-2031-CD,2026-11-20,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,901,00901-2026-2031-CD,2026-11-20,212,"Molina Soto, Nathaly Milagros",coautor,F
+diputados,900,00900-2026-2031-CD,2026-11-20,179,"Fernandez Nina, Nery Rodolfo",autor,M
+diputados,900,00900-2026-2031-CD,2026-11-20,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,900,00900-2026-2031-CD,2026-11-20,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,900,00900-2026-2031-CD,2026-11-20,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,900,00900-2026-2031-CD,2026-11-20,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,900,00900-2026-2031-CD,2026-11-20,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,900,00900-2026-2031-CD,2026-11-20,183,"García Huby, Fernando Alberto",coautor,M
+diputados,900,00900-2026-2031-CD,2026-11-20,200,"Llaque Linares, Nora María",coautor,F
+diputados,900,00900-2026-2031-CD,2026-11-20,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,899,00899-2026-2031-CD,2026-11-20,262,"Alcorta Suero, María Lourdes Pía Luisa",autor,F
+diputados,899,00899-2026-2031-CD,2026-11-20,60,"Jáuregui Martínez de Aguayo, María de los Milagros Jackeline",coautor,F
+diputados,899,00899-2026-2031-CD,2026-11-20,272,"Calisto Giampietri, Francisco José",coautor,M
+diputados,899,00899-2026-2031-CD,2026-11-20,287,"Mancha Pineda, Estanislao Edgar",coautor,M
+diputados,899,00899-2026-2031-CD,2026-11-20,83,"Muñante Barrios, Alejandro",coautor,M
+diputados,899,00899-2026-2031-CD,2026-11-20,263,"Ampuero Meza, Katherine Milagros",coautor,F
+diputados,899,00899-2026-2031-CD,2026-11-20,303,"Velásquez García, Miguel Ángel",coautor,M
+diputados,898,00898-2026-2031-CD,2026-11-20,159,"Camargo Porta, Raúl Jesús",autor,M
+diputados,898,00898-2026-2031-CD,2026-11-20,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,898,00898-2026-2031-CD,2026-11-20,157,"Cabrera Nieto, Juan César",coautor,M
+diputados,898,00898-2026-2031-CD,2026-11-20,144,"Albañil Carmona, Henry Antonio",coautor,M
+diputados,898,00898-2026-2031-CD,2026-11-20,145,"Alvarón De la Cruz, Édgar Adrián",coautor,M
+diputados,898,00898-2026-2031-CD,2026-11-20,201,"López Letona, Heber",coautor,M
+diputados,897,00897-2026-2031-CD,2026-11-20,152,"Benítez Barrionuevo, Jessica",autor,F
+diputados,897,00897-2026-2031-CD,2026-11-20,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,897,00897-2026-2031-CD,2026-11-20,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,897,00897-2026-2031-CD,2026-11-20,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,897,00897-2026-2031-CD,2026-11-20,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,897,00897-2026-2031-CD,2026-11-20,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,897,00897-2026-2031-CD,2026-11-20,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,897,00897-2026-2031-CD,2026-11-20,183,"García Huby, Fernando Alberto",coautor,M
+diputados,897,00897-2026-2031-CD,2026-11-20,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,897,00897-2026-2031-CD,2026-11-20,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,897,00897-2026-2031-CD,2026-11-20,200,"Llaque Linares, Nora María",coautor,F
+diputados,897,00897-2026-2031-CD,2026-11-20,174,"Duarte Patiño de Pezet, Carmen Georgina",coautor,F
+diputados,896,00896-2026-2031-CD,2026-11-19,250,"Uribe Sáenz, Romina Alejandra",autor,F
+diputados,896,00896-2026-2031-CD,2026-11-19,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,896,00896-2026-2031-CD,2026-11-19,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,896,00896-2026-2031-CD,2026-11-19,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,896,00896-2026-2031-CD,2026-11-19,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,896,00896-2026-2031-CD,2026-11-19,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,896,00896-2026-2031-CD,2026-11-19,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,896,00896-2026-2031-CD,2026-11-19,200,"Llaque Linares, Nora María",coautor,F
+diputados,896,00896-2026-2031-CD,2026-11-19,177,"Fernandez de la Torre, Hilda Judit",coautor,F
+diputados,896,00896-2026-2031-CD,2026-11-19,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,896,00896-2026-2031-CD,2026-11-19,174,"Duarte Patiño de Pezet, Carmen Georgina",coautor,F
+diputados,896,00896-2026-2031-CD,2026-11-19,183,"García Huby, Fernando Alberto",coautor,M
+diputados,895,00895-2026-2031-CD,2026-11-19,233,"Quispe Candia, Luis Eliseo",autor,M
+diputados,895,00895-2026-2031-CD,2026-11-19,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,895,00895-2026-2031-CD,2026-11-19,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,895,00895-2026-2031-CD,2026-11-19,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,895,00895-2026-2031-CD,2026-11-19,200,"Llaque Linares, Nora María",coautor,F
+diputados,895,00895-2026-2031-CD,2026-11-19,174,"Duarte Patiño de Pezet, Carmen Georgina",coautor,F
+diputados,895,00895-2026-2031-CD,2026-11-19,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,895,00895-2026-2031-CD,2026-11-19,183,"García Huby, Fernando Alberto",coautor,M
+diputados,895,00895-2026-2031-CD,2026-11-19,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,895,00895-2026-2031-CD,2026-11-19,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,894,00894-2026-2031-CD,2026-11-19,174,"Duarte Patiño de Pezet, Carmen Georgina",autor,F
+diputados,894,00894-2026-2031-CD,2026-11-19,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,894,00894-2026-2031-CD,2026-11-19,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,894,00894-2026-2031-CD,2026-11-19,212,"Molina Soto, Nathaly Milagros",coautor,F
+diputados,894,00894-2026-2031-CD,2026-11-19,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,894,00894-2026-2031-CD,2026-11-19,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,894,00894-2026-2031-CD,2026-11-19,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,894,00894-2026-2031-CD,2026-11-19,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,893,00893-2026-2031-CD,2026-11-19,257,"Yataco Torrealva, José Ricardo",autor,M
+diputados,893,00893-2026-2031-CD,2026-11-19,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,893,00893-2026-2031-CD,2026-11-19,145,"Alvarón De la Cruz, Édgar Adrián",coautor,M
+diputados,893,00893-2026-2031-CD,2026-11-19,201,"López Letona, Heber",coautor,M
+diputados,893,00893-2026-2031-CD,2026-11-19,224,"Peralta Jorpa, Máximo",coautor,M
+diputados,892,00892-2026-2031-CD,2026-11-19,174,"Duarte Patiño de Pezet, Carmen Georgina",autor,F
+diputados,892,00892-2026-2031-CD,2026-11-19,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,892,00892-2026-2031-CD,2026-11-19,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,892,00892-2026-2031-CD,2026-11-19,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,892,00892-2026-2031-CD,2026-11-19,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,892,00892-2026-2031-CD,2026-11-19,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,892,00892-2026-2031-CD,2026-11-19,212,"Molina Soto, Nathaly Milagros",coautor,F
+diputados,892,00892-2026-2031-CD,2026-11-19,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,891,00891-2026-2031-CD,2026-11-19,209,"Mendoza Bernedo, Liz Huli",autor,F
+diputados,891,00891-2026-2031-CD,2026-11-19,162,"Castro Grández, Royser",coautor,M
+diputados,891,00891-2026-2031-CD,2026-11-19,259,"Yuffra Lugo, Ana Luisa",coautor,F
+diputados,891,00891-2026-2031-CD,2026-11-19,234,"Ramos Rosales, María Candelaria",coautor,F
+diputados,891,00891-2026-2031-CD,2026-11-19,147,"Andrade Salguero de Alvarez, Gladys Griselda",coautor,F
+diputados,891,00891-2026-2031-CD,2026-11-19,217,"Palma Mendoza, José Marvin",coautor,M
+diputados,891,00891-2026-2031-CD,2026-11-19,214,"Muñoz Yurivilca, Kim Tami",coautor,F
+diputados,891,00891-2026-2031-CD,2026-11-19,59,"Infantes Castañeda, Mery Eliana",coautor,F
+diputados,890,00890-2026-2031-CD,2026-11-19,206,"Martínez Paitan, Paola Isabel",autor,F
+diputados,890,00890-2026-2031-CD,2026-11-19,151,"Baella Malca, José Isidro",coautor,M
+diputados,890,00890-2026-2031-CD,2026-11-19,128,"Zeballos Aponte, Jorge Arturo",coautor,M
+diputados,890,00890-2026-2031-CD,2026-11-19,148,"Aranda Vásquez, Christian",coautor,M
+diputados,890,00890-2026-2031-CD,2026-11-19,258,"Yonz Nuñez, Mady Verónica",coautor,F
+diputados,890,00890-2026-2031-CD,2026-11-19,256,"Yalta Sotelo, Carlos Alberto",coautor,M
+diputados,890,00890-2026-2031-CD,2026-11-19,197,"Krklec Torres, Frank",coautor,M
+diputados,889,00889-2026-2031-CD,2026-11-19,202,"Manay Pillaca, Alejandro José",autor,M
+diputados,889,00889-2026-2031-CD,2026-11-19,188,"Guillén Valencia, Héctor",coautor,M
+diputados,889,00889-2026-2031-CD,2026-11-19,230,"Poma Huamani, Haydee Celinda",coautor,F
+diputados,889,00889-2026-2031-CD,2026-11-19,248,"Tito Rojas, César Hugo",coautor,M
+diputados,889,00889-2026-2031-CD,2026-11-19,194,"Huilca Flores, Indira Isabel",coautor,F
+diputados,889,00889-2026-2031-CD,2026-11-19,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,889,00889-2026-2031-CD,2026-11-19,158,"Cahuaza Mitivire, Oswar Elbis",coautor,M
+diputados,888,00888-2026-2031-CD,2026-11-19,233,"Quispe Candia, Luis Eliseo",autor,M
+diputados,888,00888-2026-2031-CD,2026-11-19,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,888,00888-2026-2031-CD,2026-11-19,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,888,00888-2026-2031-CD,2026-11-19,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,888,00888-2026-2031-CD,2026-11-19,190,"Hirache Pizarro, Gloria Charito",coautor,F
+diputados,888,00888-2026-2031-CD,2026-11-19,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,888,00888-2026-2031-CD,2026-11-19,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,888,00888-2026-2031-CD,2026-11-19,183,"García Huby, Fernando Alberto",coautor,M
+diputados,888,00888-2026-2031-CD,2026-11-19,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,888,00888-2026-2031-CD,2026-11-19,200,"Llaque Linares, Nora María",coautor,F
+diputados,888,00888-2026-2031-CD,2026-11-19,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,887,00887-2026-2031-CD,2026-11-19,202,"Manay Pillaca, Alejandro José",autor,M
+diputados,887,00887-2026-2031-CD,2026-11-19,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
+diputados,887,00887-2026-2031-CD,2026-11-19,248,"Tito Rojas, César Hugo",coautor,M
+diputados,887,00887-2026-2031-CD,2026-11-19,230,"Poma Huamani, Haydee Celinda",coautor,F
+diputados,887,00887-2026-2031-CD,2026-11-19,188,"Guillén Valencia, Héctor",coautor,M
+diputados,887,00887-2026-2031-CD,2026-11-19,158,"Cahuaza Mitivire, Oswar Elbis",coautor,M
+diputados,887,00887-2026-2031-CD,2026-11-19,191,"Holguín Aguirre, James Arturo",coautor,M
+diputados,887,00887-2026-2031-CD,2026-11-19,194,"Huilca Flores, Indira Isabel",coautor,F
+diputados,886,00886-2026-2031-CD,2026-11-19,145,"Alvarón De la Cruz, Édgar Adrián",autor,M
+diputados,886,00886-2026-2031-CD,2026-11-19,228,"Piñán Mamani, Víctor Eduardo",coautor,M
+diputados,886,00886-2026-2031-CD,2026-11-19,257,"Yataco Torrealva, José Ricardo",coautor,M
+diputados,886,00886-2026-2031-CD,2026-11-19,251,"Valqui Calderón, Demetrio Flavio",coautor,M
+diputados,886,00886-2026-2031-CD,2026-11-19,144,"Albañil Carmona, Henry Antonio",coautor,M
+diputados,886,00886-2026-2031-CD,2026-11-19,159,"Camargo Porta, Raúl Jesús",coautor,M
+diputados,885,00885-2026-2031-CD,2026-11-19,190,"Hirache Pizarro, Gloria Charito",autor,F
+diputados,885,00885-2026-2031-CD,2026-11-19,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,885,00885-2026-2031-CD,2026-11-19,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,885,00885-2026-2031-CD,2026-11-19,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,885,00885-2026-2031-CD,2026-11-19,152,"Benítez Barrionuevo, Jessica",coautor,F
+diputados,885,00885-2026-2031-CD,2026-11-19,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,885,00885-2026-2031-CD,2026-11-19,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,885,00885-2026-2031-CD,2026-11-19,200,"Llaque Linares, Nora María",coautor,F
+diputados,885,00885-2026-2031-CD,2026-11-19,183,"García Huby, Fernando Alberto",coautor,M
+diputados,885,00885-2026-2031-CD,2026-11-19,186,"Gonzales Polar, Édgar Dember",coautor,M
+diputados,885,00885-2026-2031-CD,2026-11-19,231,"Prado Vallejos, Lila Marianela",coautor,F
+diputados,884,00884-2026-2031-CD,2026-11-19,190,"Hirache Pizarro, Gloria Charito",autor,F
+diputados,884,00884-2026-2031-CD,2026-11-19,143,"Alayza Maccera, Rossana Herminia",coautor,F
+diputados,884,00884-2026-2031-CD,2026-11-19,183,"García Huby, Fernando Alberto",coautor,M
+diputados,884,00884-2026-2031-CD,2026-11-19,250,"Uribe Sáenz, Romina Alejandra",coautor,F
+diputados,884,00884-2026-2031-CD,2026-11-19,193,"Huaman Cornejo, Miguel Félix",coautor,M
+diputados,884,00884-2026-2031-CD,2026-11-19,177,"Fernandez de la Torre, Hilda Judit",coautor,F
+diputados,884,00884-2026-2031-CD,2026-11-19,233,"Quispe Candia, Luis Eliseo",coautor,M
+diputados,884,00884-2026-2031-CD,2026-11-19,175,"Espinoza Huillca, Edwin",coautor,M
+diputados,884,00884-2026-2031-CD,2026-11-19,200,"Llaque Linares, Nora María",coautor,F
+diputados,884,00884-2026-2031-CD,2026-11-19,152,"Benítez Barrionuevo, Jessica",coautor,F
 diputados,883,00883-2026-2031-CD,2026-11-19,152,"Benítez Barrionuevo, Jessica",autor,F
 diputados,883,00883-2026-2031-CD,2026-11-19,193,"Huaman Cornejo, Miguel Félix",coautor,M
 diputados,883,00883-2026-2031-CD,2026-11-19,200,"Llaque Linares, Nora María",coautor,F
@@ -451,6 +1109,8 @@ diputados,823,00823-2026-2031-CD,2026-11-10,183,"García Huby, Fernando Alberto"
 diputados,823,00823-2026-2031-CD,2026-11-10,150,"Avendaño Vilca, Giannina Iris",coautor,F
 diputados,823,00823-2026-2031-CD,2026-11-10,250,"Uribe Sáenz, Romina Alejandra",coautor,F
 diputados,823,00823-2026-2031-CD,2026-11-10,126,"Yarrow Lumbreras, Norma Martina",coautor,F
+diputados,823,00823-2026-2031-CD,2026-11-10,258,"Yonz Nuñez, Mady Verónica",adherente,F
+diputados,823,00823-2026-2031-CD,2026-11-10,201,"López Letona, Heber",adherente,M
 diputados,822,00822-2026-2031-CD,2026-11-10,156,"Buitrón Martínez, Freshman",autor,M
 diputados,822,00822-2026-2031-CD,2026-11-10,210,"Meneses Crispin, Ángel Renato",coautor,M
 diputados,822,00822-2026-2031-CD,2026-11-10,192,"Holguín Loaiza, César Augusto",coautor,M
@@ -1003,6 +1663,7 @@ diputados,730,00730-2026-2031-CD,2026-11-02,167,"Cipriani Thorne, Javier José M
 diputados,730,00730-2026-2031-CD,2026-11-02,193,"Huaman Cornejo, Miguel Félix",adherente,M
 diputados,730,00730-2026-2031-CD,2026-11-02,196,"Jibaja Ramos, Luis Ángel",adherente,M
 diputados,730,00730-2026-2031-CD,2026-11-02,227,"Perez Quispe, Jessica Sadith",adherente,F
+diputados,730,00730-2026-2031-CD,2026-11-02,212,"Molina Soto, Nathaly Milagros",adherente,F
 diputados,729,00729-2026-2031-CD,2026-11-02,261,"Zunini Yerren, Ernesto Alonzo",autor,M
 diputados,729,00729-2026-2031-CD,2026-11-02,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
 diputados,729,00729-2026-2031-CD,2026-11-02,188,"Guillén Valencia, Héctor",coautor,M
@@ -1809,7 +2470,6 @@ diputados,615,00615-2026-2031-CD,2026-10-19,219,"Palomino Pacheco, Amalia Emilia
 diputados,615,00615-2026-2031-CD,2026-10-19,218,"Palomino Casavilca, Catherin Norma",coautor,F
 diputados,615,00615-2026-2031-CD,2026-10-19,185,"Gonzales Delgado, Gabriel Robertino",coautor,M
 diputados,615,00615-2026-2031-CD,2026-10-19,191,"Holguín Aguirre, James Arturo",coautor,M
-diputados,615,00615-2026-2031-CD,2026-10-19,195,"Isla Rojas, Azucena",coautor,F
 diputados,614,00614-2026-2031-CD,2026-10-19,255,"Villanueva Calderón, Juan Amílcar",autor,M
 diputados,614,00614-2026-2031-CD,2026-10-19,261,"Zunini Yerren, Ernesto Alonzo",coautor,M
 diputados,614,00614-2026-2031-CD,2026-10-19,195,"Isla Rojas, Azucena",coautor,F
@@ -4690,6 +5350,11 @@ diputados,1,00001-2026-2031-CD,2026-08-04,168,"Colchado Huamani, Harvey Julio",c
 diputados,1,00001-2026-2031-CD,2026-08-04,149,"Arminta Valencia, Marleny Bibiana",coautor,F
 diputados,1,00001-2026-2031-CD,2026-08-04,152,"Benítez Barrionuevo, Jessica",adherente,F
 diputados,1,00001-2026-2031-CD,2026-08-04,174,"Duarte Patiño de Pezet, Carmen Georgina",adherente,F
+senado,32,00032-2026-2031-S,2026-11-27,279,"Figallo Rivadeneyra, Flavio Felipe",autor,M
+senado,32,00032-2026-2031-S,2026-11-27,284,"Iturregui Byrne, Patricia Milagros",coautor,F
+senado,32,00032-2026-2031-S,2026-11-27,289,"Matute Charún, Susana Flor de María",coautor,F
+senado,32,00032-2026-2031-S,2026-11-27,270,"Bonifaz Carmona, Nora",coautor,F
+senado,32,00032-2026-2031-S,2026-11-27,271,"Caballero León, Carlos David",coautor,M
 senado,30,00030-2026-2031-S,2026-11-18,262,"Alcorta Suero, María Lourdes Pía Luisa",autor,F
 senado,30,00030-2026-2031-S,2026-11-18,263,"Ampuero Meza, Katherine Milagros",coautor,F
 senado,30,00030-2026-2031-S,2026-11-18,272,"Calisto Giampietri, Francisco José",coautor,M

@@ -36,6 +36,7 @@ import argparse
 import base64
 import json
 import time
+import urllib.error
 import urllib.request
 from datetime import date, timedelta
 from pathlib import Path
@@ -54,6 +55,18 @@ CLAVE = b"ProdALg5ZrAsxBMD"   # ENCRYPTION_KEY del bundle del portal
 ROLES = {1: "autor", 2: "coautor", 3: "adherente"}
 CAMARAS = {"D": "diputados", "S": "senado"}
 PAUSA = 0.25
+ESPERAS = (5, 15, 45, 90)   # reintentos ante cortes de red (DNS, connection reset)
+
+
+def reintentar(fn, *a):
+    for espera in (*ESPERAS, None):
+        try:
+            return fn(*a)
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+            if espera is None:
+                raise
+            print(f"  red: {e}; reintento en {espera}s", flush=True)
+            time.sleep(espera)
 
 
 def cifrar(s: str) -> str:
@@ -75,7 +88,7 @@ def post(url: str, body: dict) -> dict:
 def lista(cod: str, paso: int = 200) -> list[dict]:
     filas, k = [], 0
     while True:
-        d = post(f"{API}/proyecto-ley/lista-con-filtro",
+        d = reintentar(post, f"{API}/proyecto-ley/lista-con-filtro",
                  {"perParId": PERIODO, "codTipoParl": cod, "pageSize": paso, "rowStart": k})
         lote = d["data"]["proyectos"]
         filas += lote
@@ -89,7 +102,7 @@ def lista(cod: str, paso: int = 200) -> list[dict]:
 
 def detalle(num: int, cod: str) -> dict:
     url = f"{API}/expediente/{cifrar(str(PERIODO))}/{cifrar(str(num))}?codTipoParl={cod}"
-    d = json.loads(fetch(url))
+    d = json.loads(reintentar(fetch, url))
     if d.get("code") != 200:
         raise RuntimeError(f"{cod}{num}: {d.get('status')}")
     return d["data"]
