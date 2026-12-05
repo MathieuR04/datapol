@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quién cerró el REINFO · Datapol</title>
+  <meta name="description" content="Cómo votó cada diputado en las dos votaciones del REINFO del 4 de diciembre de 2026: la ampliación hasta 2027 y el cierre definitivo.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Datapol">
+  <meta property="og:title" content="Quién cerró el REINFO">
+  <meta property="og:description" content="Los 130 diputados en las dos votaciones del REINFO, en un solo cuadro.">
+  <meta property="og:url" content="https://datapol.lat/articulos/reinfo-votacion/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://datapol.lat/shared/nav.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg:     #f5f0e8;
+      --border: #cfc0ab;
+      --text:   #1a1209;
+      --muted:  #7a6858;
+      --dim:    #b0a090;
+      --terra:  #c4603a;
+      --sand:   #d9c9b4;
+      --card:   #fbf8f2;
+      --surface:#ede8df;
+      --anti:   #6b7d2a;
+      --pro:    #a8322a;
+      --neutral:#9c8f80;
+    }
+    html, body { background: var(--bg); color: var(--text); font-family: 'Inter', -apple-system, sans-serif; }
+
+    .article { max-width: 760px; margin: 0 auto; padding: 2.5rem 2rem 5rem; }
+    .wide { width: min(1080px, calc(100vw - 2rem)); position: relative; left: 50%; transform: translateX(-50%); }
+
+    .article-back { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); text-decoration: none; margin-bottom: 2rem; transition: color .12s; }
+    .article-back:hover { color: var(--text); }
+    .article-tag { font-size: 9px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--terra); margin-bottom: 0.6rem; }
+    .article-title { font-family: 'Bebas Neue', Impact, sans-serif; font-size: 48px; letter-spacing: 0.03em; line-height: 1.0; color: var(--text); margin-bottom: 1rem; }
+    .article-byline { display: flex; align-items: center; gap: 0.75rem; font-size: 11px; color: var(--muted); padding-bottom: 1.4rem; border-bottom: 2px solid var(--text); margin-bottom: 2rem; flex-wrap: wrap; }
+    .article-byline-author { font-weight: 600; color: var(--text); }
+    .article-byline-sep { width: 3px; height: 3px; border-radius: 50%; background: var(--border); flex-shrink: 0; }
+
+    .article-body { font-size: 15px; line-height: 1.82; color: var(--text); }
+    .article-body p { margin-bottom: 1.4em; }
+    .article-body strong { font-weight: 600; }
+    .article-body h2 { font-family: 'Bebas Neue', Impact, sans-serif; font-size: 26px; letter-spacing: 0.05em; color: var(--text); margin: 2.2em 0 0.7em; padding-top: 0.2em; border-top: 1.5px solid var(--border); }
+
+    .stats-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin: 1.8em 0; }
+    .stat-box { background: var(--text); color: var(--sand); padding: 0.9rem 1rem; border-radius: 3px; text-align: center; }
+    .stat-box-num { font-family: 'Bebas Neue', Impact, sans-serif; font-size: 36px; letter-spacing: 0.04em; line-height: 1; color: #fff; }
+    .stat-box-label { font-size: 10px; line-height: 1.45; opacity: 0.75; margin-top: 0.3rem; }
+    .highlight-box { border-left: 3px solid var(--terra); padding: 0.5rem 0 0.5rem 1.1rem; margin: 1.6em 0; background: rgba(196,96,58,0.06); border-radius: 0 3px 3px 0; }
+    .highlight-box p { margin-bottom: 0; font-size: 14px; line-height: 1.7; }
+    figure { margin: 1.8em 0 2em; }
+    .fig-title { font-size: 13px; font-weight: 700; margin-bottom: 0.2rem; }
+    .fig-sub { font-size: 11.5px; color: var(--muted); line-height: 1.5; margin-bottom: 0.8rem; }
+    figcaption { font-size: 10.5px; color: var(--muted); line-height: 1.5; margin-top: 0.6rem; }
+
+    .legend { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; font-size: 11px; color: var(--muted); margin: 0.6rem 0 0.9rem; }
+    .legend button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; display: inline-flex; align-items: center; padding: 0.15rem 0; }
+    .legend button.off { opacity: 0.35; }
+    .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 0.35rem; }
+
+    /* Matriz */
+    .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .mxfig { width: min(860px, calc(100vw - 2rem)); }
+    .mx { display: grid; min-width: 660px; grid-template-columns: 52px 108px 3.4fr 1.4fr 1.9fr 1.4fr; font-size: 10.5px; }
+    .mx .h { font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding: 0.35rem 0.4rem; border-bottom: 1.5px solid var(--text); display: flex; align-items: flex-end; line-height: 1.25; }
+    .mx .h.si { color: #1f7a4d; } .mx .h.no { color: #b23a2e; }
+    .mx .axis { font-size: 9.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text); grid-column: 3 / -1; padding: 0 0.4rem 0.3rem; text-align: center; }
+    .mx .corner { grid-column: span 2; }
+    .mx .corner.top { border-bottom: none; }
+    .mx .vaxis { grid-column: 1; grid-row: 3 / 7; writing-mode: vertical-rl; transform: rotate(180deg); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0.6rem 0; font-size: 9.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text); line-height: 1.3; border-left: 1.5px solid var(--text); }
+    .mx .vaxis small { display: block; font-weight: 500; letter-spacing: 0.02em; text-transform: none; color: var(--muted); font-size: 10.5px; margin-left: 0.2rem; }
+    .mx .rh { padding-left: 0.5rem !important; font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding: 0.5rem 0.5rem 0.5rem 0; border-bottom: 1px solid var(--sand); line-height: 1.25; }
+    .mx .rh.si { color: #1f7a4d; } .mx .rh.no { color: #b23a2e; }
+    .mx .rh small { display: block; font-size: 8.5px; letter-spacing: 0.08em; color: var(--dim); margin-bottom: 0.15rem; }
+    .mx .c { border-bottom: 1px solid var(--sand); border-left: 1px solid var(--sand); padding: 0.4rem; display: flex; flex-wrap: wrap; gap: 3px; align-content: flex-start; min-height: 44px; position: relative; }
+    .mx .c.key { background: rgba(196,96,58,0.07); }
+    .mx .c .n { position: absolute; right: 4px; bottom: 2px; font-family: 'Bebas Neue', Impact, sans-serif; font-size: 15px; color: var(--dim); line-height: 1; pointer-events: none; }
+    .dot { width: 26px; height: 26px; border-radius: 50%; border: 2.5px solid; background: var(--surface); position: relative; cursor: pointer; flex: none; overflow: hidden; transition: opacity .15s, transform .12s; }
+    .dot img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; border-radius: 50%; position: relative; }
+    .dot span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 8.5px; font-weight: 700; color: #fff; }
+    .dot:hover { transform: scale(1.25); z-index: 2; }
+    .mx.dim .dot:not(.on) { opacity: 0.12; }
+    .mxnote { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: 10.5px; color: var(--muted); margin-top: 0.4rem; }
+
+
+    /* ejes anti / pro REINFO */
+    .mx .h.anti, .mx .rh.anti { color: var(--anti); }
+    .mx .h.pro, .mx .rh.pro { color: var(--pro); }
+    .mx .c.anti { background: rgba(107,125,42,0.10); }
+    .mx .c.pro { background: rgba(168,50,42,0.08); }
+    .mx .corner { font-size: 9px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); display: flex; flex-direction: column; justify-content: flex-end; padding: 0 0.5rem 0.35rem 0; border-bottom: 1.5px solid var(--text); line-height: 1.3; }
+    .mx .axis small { display: block; font-weight: 500; letter-spacing: 0.02em; text-transform: none; color: var(--muted); font-size: 10.5px; margin-top: 0.1rem; }
+    .scale { display: flex; align-items: center; gap: 0.5rem; font-size: 10.5px; color: var(--muted); margin: 0 0 0.8rem; }
+    .scale b { font-weight: 700; } .scale .a { color: var(--anti); } .scale .p { color: var(--pro); }
+    .scale .bar { flex: 0 1 160px; height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--anti), var(--neutral) 50%, var(--pro)); }
+
+    /* bandos (como facciones-presupuesto-2027) */
+    .fig { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.15rem 1.15rem 0.9rem; margin: 1.5rem 0; }
+    .fig .fig-title { font-size: 14px; }
+    .fig .fig-sub { font-size: 12px; margin-bottom: 0.9rem; }
+    .fig-note { font-size: 11px; color: var(--muted); margin-top: 0.7rem; padding-top: .55rem; border-top: 1px solid var(--border); }
+    .lg { display: flex; flex-wrap: wrap; gap: 0.45rem 1.1rem; margin: .2rem 0 .9rem; }
+    .lg-item { display: inline-flex; align-items: center; gap: .42rem; font-size: 12px; color: var(--text); }
+    .vd { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+    .v-anti { background: var(--anti); } .v-pro { background: var(--pro); } .v-abs { background: var(--neutral); }
+    .v-nv { background: transparent; box-shadow: inset 0 0 0 1.5px var(--dim); }
+    .camps { display: flex; flex-direction: column; gap: 8px; }
+    .camp { display: grid; grid-template-columns: 170px 1fr; gap: 14px; align-items: center; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: .7rem .8rem; }
+    .camp.nv { background: transparent; border-style: dashed; }
+    .camp-name { font-size: 13.5px; font-weight: 700; line-height: 1.25; }
+    .camp-sub { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .35rem; font-size: 11px; color: var(--muted); margin-top: .3rem; line-height: 1.4; }
+    .camp-sub .n { font-family: 'Bebas Neue', sans-serif; font-size: 1.9rem; line-height: 1; color: var(--text); width: 100%; }
+    .faces { display: grid; grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 12px 2px; }
+    .face { text-align: center; position: relative; outline: none; }
+    .ph { width: 54px; height: 54px; border-radius: 50%; margin: 0 auto; overflow: hidden; background: var(--surface); box-shadow: 0 0 0 3px var(--pc), 0 0 0 5px var(--card); position: relative; }
+    .ph span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: #fff; background: var(--pc); }
+    .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; position: relative; }
+    .camp.nv .ph { opacity: .5; box-shadow: 0 0 0 3px var(--pc), 0 0 0 5px var(--surface); }
+    .face:hover .ph, .face:focus .ph { box-shadow: 0 0 0 3px var(--pc), 0 0 0 5px var(--card), 0 0 0 6px var(--text); }
+    .nm { font-size: 10.5px; line-height: 1.2; margin-top: .45rem; font-weight: 600; }
+    .tray { display: flex; justify-content: center; gap: 3px; margin-top: .28rem; }
+    .tray .vd { width: 7px; height: 7px; }
+    @media (max-width: 600px) { .camp { grid-template-columns: 1fr; gap: .6rem; } .camp-sub .n { width: auto; font-size: 1.4rem; } }
+    @media (max-width: 520px) { .ph { width: 50px; height: 50px; } }
+
+    #tip { position: fixed; pointer-events: none; background: var(--text); color: #fff; font-size: 11.5px; line-height: 1.45; padding: 0.5rem 0.65rem; border-radius: 3px; max-width: 280px; z-index: 1000; display: none; }
+    #tip b { font-weight: 600; }
+    #tip .k { opacity: 0.7; font-size: 10.5px; }
+
+    table.t { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+    table.t th { font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); text-align: right; padding: 0.35rem 0.4rem; border-bottom: 1.5px solid var(--text); }
+    table.t th.g { text-align: center; border-bottom: 1px solid var(--border); }
+    table.t th:first-child, table.t td:first-child { text-align: left; }
+    table.t td { padding: 0.32rem 0.4rem; border-bottom: 1px solid var(--sand); text-align: right; }
+    table.t td.sep, table.t th.sep { border-left: 1px solid var(--border); }
+    table.t tr.tot td { font-weight: 700; border-top: 1.5px solid var(--text); border-bottom: 0; }
+    table.t i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 0.45rem; vertical-align: -1px; }
+    table.t .z { color: var(--dim); }
+
+    .ppl { display: flex; flex-wrap: wrap; gap: 0.35rem 0.5rem; margin: 0.4rem 0 1.2rem; }
+    .pp { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 11.5px; line-height: 1.2; }
+    .pp .dot { width: 22px; height: 22px; border-width: 2px; cursor: default; }
+    .pp .dot:hover { transform: none; }
+    .pp small { color: var(--muted); font-size: 10px; }
+    .nvh { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text); margin-top: 1.2rem; }
+    .nvh span { color: var(--muted); font-weight: 600; letter-spacing: 0.04em; text-transform: none; margin-left: 0.4rem; }
+
+    .footnotes { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--border); font-size: 11px; line-height: 1.6; color: var(--muted); }
+    .footnotes p { margin-bottom: 0.6em; }
+    .footnotes h4 { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text); margin: 1.2em 0 0.4em; }
+    .footnotes a { color: var(--muted); }
+    .article-footer { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-size: 11px; color: var(--muted); }
+    .article-footer a { color: var(--muted); text-decoration: none; font-weight: 600; letter-spacing: 0.06em; font-size: 10px; text-transform: uppercase; }
+    .article-footer a:hover { color: var(--text); }
+
+    #yape-modal { display: none; position: fixed; inset: 0; background: rgba(26,18,9,0.6); z-index: 3000; align-items: center; justify-content: center; }
+    #yape-modal .ym { background: var(--bg); border-radius: 4px; padding: 1.4rem 1.6rem; text-align: center; }
+    #yape-modal p { font-family: 'Bebas Neue', Impact, sans-serif; font-size: 22px; letter-spacing: 0.06em; margin-bottom: 0.8rem; }
+    #yape-modal img { width: 220px; height: auto; display: block; margin: 0 auto 0.9rem; }
+    #yape-modal button { font: 600 10px 'Inter', sans-serif; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.45rem 0.9rem; border: 1px solid var(--border); background: transparent; color: var(--muted); border-radius: 3px; cursor: pointer; }
+
+    @media (max-width: 600px) {
+      .article { padding: 1.5rem 1rem 3rem; }
+      .article-title { font-size: 34px; }
+      .article-body { font-size: 14px; }
+      .stats-strip { grid-template-columns: 1fr; }
+      table.t { font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="nav">
+  <a class="nav-brand" href="/">DATAPOL</a>
+  <div class="nav-social">
+    <a class="nav-social-link" href="https://x.com/KhamaRamaq" target="_blank" rel="noopener" title="X / Twitter">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"></path></svg>
+    </a>
+    <a class="nav-social-link" href="https://www.linkedin.com/in/mathieu-rojas-egoavil-889a64293/" target="_blank" rel="noopener" title="LinkedIn">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+    </a>
+    <button class="nav-social-link nav-yape-btn" onclick="document.getElementById('yape-modal').style.display='flex'" title="Yape">
+      <span class="nav-yape-label">YAPE</span>
+    </button>
+    <div class="nav-sep" style="margin:0 0.4rem"></div>
+    <span class="nav-author">MATHIEU ROJAS</span>
+  </div>
+</div>
+
+<div id="yape-modal" onclick="if(event.target===this)this.style.display='none'">
+  <div class="ym">
+    <p>Apoya con Yape</p>
+    <img src="https://datapol.lat/shared/images/yape_qr.png" alt="QR de Yape">
+    <button onclick="document.getElementById('yape-modal').style.display='none'">Cerrar</button>
+  </div>
+</div>
+
+<article class="article">
+  <a class="article-back" href="/articulos/">
+    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="8,1 3,6 8,11"></polyline></svg>
+    Todos los artículos
+  </a>
+  <div class="article-tag">Congreso · Cámara de Diputados · 4 de diciembre de 2026</div>
+  <h1 class="article-title">Quién cerró el REINFO</h1>
+  <div class="article-byline">
+    <span class="article-byline-author">Mathieu Rojas</span>
+    <span class="article-byline-sep"></span>
+    <span>Actualizado 2026-12-04 19:45</span>
+  </div>
+
+  <div class="article-body">
+    <p>El viernes 4 de diciembre, la Cámara de Diputados votó dos veces sobre el futuro del Registro Integral de Formalización Minera. A las 14:47 rechazó el <strong>dictamen en mayoría</strong> de la Comisión de Energía y Minas, que ampliaba el REINFO hasta el 31 de diciembre de 2027. Cuatro minutos después, a las 14:51, aprobó el <strong>primer dictamen en minoría</strong>, que lo cierra el 31 de diciembre de 2026 y da seis meses de adecuación a los mineros que sigan inscritos.</p>
+    <p>Pusimos a los 130 diputados en un solo cuadro: cómo votó cada uno en la primera votación y cómo votó en la segunda. Así se ve quién fue coherente, quién cambió y quién no estuvo.</p>
+
+    <div class="stats-strip">
+      <div class="stat-box"><div class="stat-box-num">77 de 77</div><div class="stat-box-label">diputados que votaron por cerrar el REINFO también votaron contra ampliarlo</div></div>
+      <div class="stat-box"><div class="stat-box-num">7</div><div class="stat-box-label">votaron en contra de los dos dictámenes: ni ampliar ni cerrar</div></div>
+      <div class="stat-box"><div class="stat-box-num">21 de 32</div><div class="stat-box-label">diputados de Juntos por el Perú no votaron el cierre</div></div>
+    </div>
+
+    <h2>Las dos votaciones en un cuadro</h2>
+    <p>Cada punto es un diputado, con el color de su bancada. Las <strong>filas</strong> son la primera votación, ampliar el REINFO hasta 2027, y las <strong>columnas</strong> son la segunda, cerrarlo en 2026. Ordenamos los dos ejes de la misma forma: <strong>arriba y a la izquierda, el voto contra el REINFO</strong>; abajo y a la derecha, el voto a su favor. Pasa el cursor sobre un punto para ver el nombre, o haz clic en una bancada para resaltarla.</p>
+  </div>
+
+  <figure class="wide mxfig">
+    <div class="fig-title">Voto de cada diputado en las dos votaciones del REINFO</div>
+    <div class="fig-sub">117 diputados. No incluye a quienes tenían licencia, a los ausentes toda la sesión ni a la presidencia.</div>
+    <div class="scale"><b class="a">Contra el REINFO</b><span class="bar"></span><b class="p">A favor del REINFO</b></div>
+    <div class="legend" id="leg"></div>
+    <div class="scroll"><div class="mx" id="mx"></div></div>
+    <figcaption>Abandonó la sesión: marcó asistencia en algún momento de la sesión y no registró voto.</figcaption>
+  </figure>
+
+  <div class="article-body">
+    <p>Quien votó igual de coherente en las dos votaciones cae en la diagonal. Arriba a la izquierda, en verde, están los <strong>77</strong> que votaron contra ampliar y a favor de cerrar, sin excepción: Fuerza Popular, Renovación Popular y Buen Gobierno en bloque, más siete diputados de Obras y Marlon Aguirre, el único de Juntos por el Perú.</p>
+    <p>En la esquina opuesta, en rojo, están los <strong>seis</strong> que defendieron el REINFO en las dos votaciones: tres de Obras (Cabrera, Camargo y Yataco), dos de Ahora Nación (Sonco y Meneses) y James Holguín, de JP.</p>
+
+    <div class="highlight-box"><p><strong>Ni ampliar ni cerrar.</strong> Siete diputados votaron en contra de los dos dictámenes: <span id="nn"></span>. Rechazaron extender el registro hasta 2027 y también rechazaron cerrarlo este año.</p></div>
+
+    <h2>Bancada por bancada</h2>
+  </div>
+
+  <figure>
+    <div class="scroll">
+      <table class="t" id="tb"></table>
+    </div>
+    <figcaption>No votó incluye licencias, ausentes y diputados que abandonaron la sesión. Buen Gobierno incluye a Oscar Reto, que presidía la sesión y no vota.</figcaption>
+  </figure>
+
+  <div class="article-body">
+    <p>Juntos por el Perú, la segunda bancada más grande con 32 diputados, fue la que menos votó. En el cierre del REINFO solo votaron 11 de sus miembros. La autora del dictamen en mayoría, <strong>Yenifer Paredes</strong>, marcó asistencia en la mañana y no estaba en ninguna de las dos votaciones. Lo mismo <strong>Amalia Palomino Pacheco</strong>, que había presentado la cuestión previa para devolver el proyecto a comisión.</p>
+
+    <h2>Los bandos, cara por cara</h2>
+    <p>Agrupamos a los 129 diputados según cómo votaron las dos veces, ordenados del voto más contrario al REINFO al más favorable. Al final van los que tenían <strong>licencia</strong> y los <strong>ausentes</strong> toda la sesión. Los que <strong>abandonaron la sesión</strong> marcaron asistencia en algún momento y no votaron ninguna de las dos veces.</p>
+  </div>
+
+  <div class="fig">
+    <div class="fig-title">Los bandos del REINFO</div>
+    <div class="fig-sub">129 diputados · Pleno de la Cámara de Diputados, 4/12/2026</div>
+    <div class="lg">
+      <span class="lg-item"><span class="vd v-anti"></span>Voto contra el REINFO</span>
+      <span class="lg-item"><span class="vd v-pro"></span>Voto a favor del REINFO</span>
+      <span class="lg-item"><span class="vd v-abs"></span>Abstención</span>
+      <span class="lg-item"><span class="vd v-nv"></span>No votó</span>
+    </div>
+    <div class="camps" id="camps"></div>
+    <div class="fig-note">Puntos bajo cada foto: primera votación (ampliar) y segunda votación (cerrar). Fuente: reporte provisional del Pleno de la Cámara de Diputados, completado con los votos orales.</div>
+  </div>
+
+  <div class="footnotes">
+    <h4>Datos y advertencias</h4>
+    <p><strong>Fuente:</strong> <a href="https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261204-provisional.pdf" target="_blank" rel="noopener">reporte de asistencia y votación del Pleno de la Cámara de Diputados del 4/12/2026</a>. Es información provisional y no incluye los votos orales. Fotos: Congreso de la República.</p>
+    <p><strong>Votos orales.</strong> Dictamen en minoría: el tablero registró 75 a favor, 16 en contra y 6 abstenciones; con los votos orales de César Revilla y Carlos Zegarra (a favor) y de Indira Huilca (en contra), el resultado oficial es 77, 17 y 6. Dictamen en mayoría: el tablero registró 6 a favor, 81 en contra y 9 abstenciones; con los votos orales de Revilla, Rafael Celiz, Zegarra y Félix Chang (en contra), el resultado oficial es 6, 85 y 9.</p>
+    <p><strong>Abandonaron la sesión.</strong> Incluye a quienes marcaron asistencia en alguno de los registros anteriores a la votación (10:06, 11:17 o 14:06) y figuran ausentes al votar, y a quienes figuran en la sala sin registrar voto.</p>
+    <p><strong>Presidencia.</strong> Oscar Reto (Buen Gobierno) presidía la sesión y no vota. No aparece en el cuadro ni en los bandos.</p>
+  </div>
+
+  <div class="article-footer">
+    <a href="/articulos/">← Todos los artículos</a>
+    <span>datapol.lat</span>
+  </div>
+</article>
+
+<div id="tip"></div>
+
+<script>
+{
+const IMG = '../congreso-2026-2031/data/fotos/diputados/';
+const P = {
+  FP:  {n:'Fuerza Popular', c:'#ea580c'},
+  RP:  {n:'Renovación Popular', c:'#1e3a8a'},
+  PBG: {n:'Buen Gobierno', c:'#fbbf24'},
+  PCO: {n:'Obras', c:'#d97706'},
+  AN:  {n:'Ahora Nación', c:'#dc2626'},
+  JP:  {n:'Juntos por el Perú', c:'#166534'}
+};
+const PORD = ['FP','RP','PBG','PCO','AN','JP'];
+// [bancada, nombre, foto, cat cerrar (minoría), cat ampliar (mayoría), -, -, código cerrar, código ampliar]
+const D = [["FP", "Abensur Pinasco, Jaime", "abensur-pinasco-jaime-americo", "S", "N", 0, 0, "S", "N"], ["FP", "Alegría García, Luis", "alegria-garcia-luis-arturo", "S", "N", 0, 0, "S", "N"], ["FP", "Andrade Salguero, Gladys", "andrade-salguero-de-alvarez-gladys-griselda", "S", "N", 0, 0, "S", "N"], ["FP", "Barbarán Reyes, Rosangella", "barbaran-reyes-rosangela-andrea", "S", "N", 0, 0, "S", "N"], ["FP", "Beteta Rubín, Karina", "beteta-rubin-karina-juliza", "S", "N", 0, 0, "S", "N"], ["FP", "Bobadilla Galindo, Ángel", "bobadilla-galindo-angel-bruno", "S", "N", 0, 0, "S", "N"], ["FP", "Castillo Rivas, Eduardo", "castillo-rivas-eduardo-enrique", "S", "N", 0, 0, "S", "N"], ["FP", "Castro Cruz, Javier", "castro-cruz-javier-alejandro", "S", "N", 0, 0, "S", "N"], ["FP", "Castro Grández, Royser", "castro-grandez-royser", "S", "N", 0, 0, "S", "N"], ["FP", "Celiz Castillo, Rafael", "celiz-castillo-rafael-aldo", "S", "N", 0, 1, "S", "N"], ["FP", "Chacón de Vettori, Cecilia", "chacon-de-vettori-cecilia-isabel", "S", "N", 0, 0, "S", "N"], ["FP", "Columbus Murata, Diethell", "columbus-murata-diethell", "S", "N", 0, 0, "S", "N"], ["FP", "Dodero Jovich, Pierangeli", "dodero-jovich-pierangeli-daniela", "S", "N", 0, 0, "S", "N"], ["FP", "Domínguez Herrera, Carlos", "dominguez-herrera-carlos-alberto", "S", "N", 0, 0, "S", "N"], ["FP", "Figari Mendoza, Pier Paolo", "figari-mendoza-pier-paolo", "S", "N", 0, 0, "S", "N"], ["FP", "Gamarra Pita, Luzmila", "gamarra-pita-luzmila-maria-del-carmen", "S", "N", 0, 0, "S", "N"], ["FP", "Gatica Vega, Francisco", "gatica-vega-francisco-javier", "S", "N", 0, 0, "S", "N"], ["FP", "Infantes Castañeda, Mery", "infantes-castaneda-mery-eliana", "S", "N", 0, 0, "S", "N"], ["FP", "Leiva Baylón, Leticia", "leiva-baylon-leticia-maruja", "S", "N", 0, 0, "S", "N"], ["FP", "Mendoza Bernedo, Liz", "mendoza-bernedo-liz-huli", "S", "N", 0, 0, "S", "N"], ["FP", "Meza Rivera, Flor", "meza-rivera-flor-de-jesus", "S", "N", 0, 0, "S", "N"], ["FP", "Muñoz Yurivilca, Kim", "munoz-yurivilca-kim-tami", "S", "N", 0, 0, "S", "N"], ["FP", "Navas Sánchez, Jessica", "navas-sanchez-jessica-lizbeth", "S", "N", 0, 0, "S", "N"], ["FP", "Obando Morgan, Auristela", "obando-morgan-auristela-ana", "S", "N", 0, 0, "S", "N"], ["FP", "Pacheco Quispe, Marco", "pacheco-quispe-marco-antonio", "S", "N", 0, 0, "S", "N"], ["FP", "Palma Mendoza, José", "palma-mendoza-jose-marvin", "S", "N", 0, 0, "S", "N"], ["FP", "Patiño Urco, Ana", "patino-urco-ana-bertha", "S", "N", 0, 0, "S", "N"], ["FP", "Paucara Paxi, Carmela", "paucara-paxi-carmela", "S", "N", 0, 0, "S", "N"], ["FP", "Pinasco Montenegro, Nary", "pinasco-montenegro-nary-benvinda", "S", "N", 0, 0, "S", "N"], ["FP", "Quezada Castro, Geanmarco", "quezada-castro-geanmarco-antonio", "S", "N", 0, 0, "S", "N"], ["FP", "Ramos Rosales, María", "ramos-rosales-maria-candelaria", "LIC", "LIC", 0, 0, "LAP", "LAP"], ["FP", "Revilla Villanueva, César", "revilla-villanueva-cesar-manuel", "S", "N", 1, 1, "S", "N"], ["FP", "Salas Rivera, Alexander", "salas-rivera-alexander", "S", "N", 0, 0, "S", "N"], ["FP", "Silupú Inga, María", "silupu-inga-maria-luisa", "S", "N", 0, 0, "S", "N"], ["FP", "Takayama Jiménez, Liliana", "takayama-jimenez-liliana-milagros", "S", "N", 0, 0, "S", "N"], ["FP", "Ticlla Rafael, Segundo", "ticlla-rafael-segundo-senovio", "S", "N", 0, 0, "S", "N"], ["FP", "Trujillo Zegarra, Gilmer", "trujillo-zegarra-gilmer", "S", "N", 0, 0, "S", "N"], ["FP", "Valqui Ordóñez, Jhonn", "valqui-ordonez-jhonn-brayam", "S", "N", 0, 0, "S", "N"], ["FP", "Vidaurre Floridas, César", "vidaurre-floridas-cesar-manuel", "S", "N", 0, 0, "S", "N"], ["FP", "Yuffra Lugo, Ana", "yuffra-lugo-ana-luisa", "S", "N", 0, 0, "S", "N"], ["FP", "Zegarra Sánchez, Carlos", "zegarra-sanchez-carlos-alberto", "S", "N", 1, 1, "S", "N"], ["RP", "Aranda Vásquez, Christian", "aranda-vasquez-christian", "S", "N", 0, 0, "S", "N"], ["RP", "Baella Malca, José", "baella-malca-jose-isidro", "S", "N", 0, 0, "S", "N"], ["RP", "Bazán Calderón, Diego", "bazan-calderon-diego-alonso-fernando", "S", "N", 0, 0, "S", "N"], ["RP", "Bravo Quispe, Aldo", "bravo-quispe-aldo-antonio", "S", "N", 0, 0, "S", "N"], ["RP", "Chang Apuy, Félix", "chang-apuy-felix-see-hung", "S", "N", 0, 1, "S", "N"], ["RP", "Cipriani Thorne, Javier", "cipriani-thorne-javier-jose-maria", "S", "N", 0, 0, "S", "N"], ["RP", "De Paz Lancho, Leo", "paz-lancho-leo-miguel-de", "S", "N", 0, 0, "S", "N"], ["RP", "Krklec Torres, Frank", "krklec-torres-frank", "S", "N", 0, 0, "S", "N"], ["RP", "Martínez Paitán, Paola", "martinez-paitan-paola-isabel", "S", "N", 0, 0, "S", "N"], ["RP", "Rocha Gallegos, Roxana", "rocha-gallegos-roxana-maria", "S", "N", 0, 0, "S", "N"], ["RP", "Segura Figueroa, Gustavo", "segura-figueroa-gustavo-alexander", "S", "N", 0, 0, "S", "N"], ["RP", "Yalta Sotelo, Carlos", "yalta-sotelo-carlos-alberto", "S", "N", 0, 0, "S", "N"], ["RP", "Yarrow Lumbreras, Norma", "yarrow-lumbreras-norma-martina", "S", "N", 0, 0, "S", "N"], ["RP", "Yonz Núñez, Mady", "yonz-nunez-mady-veronica", "S", "N", 0, 0, "S", "N"], ["RP", "Zeballos Aponte, Jorge", "zeballos-aponte-jorge-arturo", "S", "N", 0, 0, "S", "N"], ["PBG", "Alayza Maccera, Rossana", "alayza-maccera-rossana-herminia", "S", "N", 0, 0, "S", "N"], ["PBG", "Benítez Barrionuevo, Jessica", "benitez-barrionuevo-jessica", "LIC", "LIC", 0, 0, "LV", "LV"], ["PBG", "Castrejón Fernández, Segundo", "castrejon-fernandez-segundo-juan", "S", "N", 0, 0, "S", "N"], ["PBG", "Duarte Patiño de Pezet, Carmen", "duarte-georgina", "S", "N", 0, 0, "S", "N"], ["PBG", "Espinoza Huillca, Edwin", "espinoza-huillca-edwin", "S", "N", 0, 0, "S", "N"], ["PBG", "Fernández de la Torre, Hilda", "fernandez-de-la-torre-hilda-judit", "LIC", "LIC", 0, 0, "LE", "LE"], ["PBG", "Fernández Nina, Nery", "fernandez-nina-nery-rodolfo", "S", "N", 0, 0, "S", "N"], ["PBG", "García Huby, Fernando", "garcia-huby-fernando-alberto", "S", "N", 0, 0, "S", "N"], ["PBG", "Gonzales Polar, Édgar", "gonzales-polar-edgar-dember", "S", "N", 0, 0, "S", "N"], ["PBG", "Hirache Pizarro, Gloria", "hirache-pizarro-gloria-charito", "S", "N", 0, 0, "S", "N"], ["PBG", "Huamán Cornejo, Miguel", "huaman-cornejo-miguel-felix", "S", "N", 0, 0, "S", "N"], ["PBG", "Llaque Linares, Nora", "llaque-linares-nora-maria", "S", "N", 0, 0, "S", "N"], ["PBG", "Molina Soto, Nathaly", "molina-soto-nathaly-milagros", "S", "N", 0, 0, "S", "N"], ["PBG", "Prado Vallejos, Lila", "prado-vallejos-lila-marianela", "S", "N", 0, 0, "S", "N"], ["PBG", "Quispe Candia, Luis", "quispe-candia-luis-eliseo", "LIC", "LIC", 0, 0, "LE", "LE"], ["PBG", "Reto Otero, Oscar", "reto-otero-oscar-de-jesus", "P", "P", 0, 0, "P", "P"], ["PBG", "Santana Vera, Milagros", "santana-vera-milagros-karina", "S", "N", 0, 0, "S", "N"], ["PBG", "Uribe Sáenz, Romina", "uribe-saenz-romina-alejandra", "S", "N", 0, 0, "S", "N"], ["PCO", "Albañil Carmona, Henry", "albanil-carmona-henry-antonio", "S", "N", 0, 0, "S", "N"], ["PCO", "Alvarón de la Cruz, Édgar", "alvaron-de-la-cruz-edgar-adrian", "S", "N", 0, 0, "S", "N"], ["PCO", "Cabrera Nieto, Juan César", "cabrera-nieto-juan-cesar", "N", "S", 0, 0, "N", "S"], ["PCO", "Camargo Porta, Raúl", "camargo-porta-raul-jesus", "N", "S", 0, 0, "N", "S"], ["PCO", "Eusebio Padilla, Arturo", "eusebio-padilla-arturo-cesar", "S", "N", 0, 0, "S", "N"], ["PCO", "Hancco Hancco, Dina", "hancco-hancco-dina-irene", "LIC", "LIC", 0, 0, "LAP", "LAP"], ["PCO", "López Letona, Heber", "lopez-letona-heber", "A", "A", 0, 0, "A", "A"], ["PCO", "Masco Cáceres, Luis", "masco-caceres-luis-aurelio", "RET", "RET", 0, 0, "X", "X"], ["PCO", "Medina Stein, Andrea", "medina-stein-andrea-dayna", "S", "N", 0, 0, "S", "N"], ["PCO", "Peralta Jorpa, Máximo", "peralta-jorpa-maximo", "RET", "RET", 0, 0, "X", "X"], ["PCO", "Piñán Mamani, Víctor", "pinan-mamani-victor-eduardo", "S", "N", 0, 0, "S", "N"], ["PCO", "Samanez Gonzales Vigil, Jeenny", "samanez-gonzales-vigil-jeenny-cristina", "S", "N", 0, 0, "S", "N"], ["PCO", "Valqui Calderón, Demetrio", "valqui-calderon-demetrio-flavio", "S", "N", 0, 0, "S", "N"], ["PCO", "Yataco Torrealva, José", "yataco-torrealva-jose-ricardo", "N", "S", 0, 0, "N", "S"], ["AN", "Armínta Valencia, Marleny", "arminta-valencia-marleny-bibiana", "A", "A", 0, 0, "A", "A"], ["AN", "Buitrón Martínez, Freshman", "buitron-martinez-freshman", "A", "N", 0, 0, "A", "N"], ["AN", "Colchado Huamani, Harvey", "colchado-huamani-harvey-julio", "N", "N", 0, 0, "N", "N"], ["AN", "Holguín Loaiza, César", "holguin-loaiza-cesar-augusto", "N", "A", 0, 0, "N", "A"], ["AN", "Huilca Flores, Indira", "huilca-flores-indira-isabel", "N", "N", 1, 0, "N", "N"], ["AN", "Manrique Olivera, Bernardino", "manrique-olivera-bernardino-jair", "N", "N", 0, 0, "N", "N"], ["AN", "Marcelo Salazar, José", "marcelo-salazar-jose-miguel", "AUS", "AUS", 0, 0, "X", "X"], ["AN", "Meneses Crispín, Ángel", "meneses-crispin-angel-renato", "N", "S", 0, 0, "N", "S"], ["AN", "Muedas Balbiese, César", "muedas-balbiese-cesar-augusto", "A", "A", 0, 0, "A", "A"], ["AN", "Sonco Villanueva, Helard", "sonco-villanueva-helard-bladimir", "N", "S", 0, 0, "N", "S"], ["JP", "Aguirre Ramos, Marlon", "aguirre-ramos-marlon-alberto", "S", "N", 0, 0, "S", "N"], ["JP", "Ambrosio Domínguez, Yuli", "ambrosio-dominguez-yuli-liliana", "AUS", "AUS", 0, 0, "X", "X"], ["JP", "Avendaño Vilca, Giannina", "avendano-vilca-giannina-iris", "A", "A", 0, 0, "A", "A"], ["JP", "Cahuaza Mitivire, Oswar", "cahuaza-mitivire-oswar-elbis", "N", "N", 0, 0, "N", "N"], ["JP", "Chipana Condori, Graciela", "chipana-condori-graciela", "RET", "PSV", 0, 0, "X", "R"], ["JP", "Condori Flores, Remigio", "condori-flores-remigio", "RET", "PSV", 0, 0, "X", "R"], ["JP", "Fernández González, Svieta", "fernandez-gonzalez-svieta-valia", "RET", "RET", 0, 0, "X", "X"], ["JP", "Flores Valdizán, Marco", "flores-valdizan-marco-antonio", "N", "A", 0, 0, "N", "A"], ["JP", "Gonzales Delgado, Gabriel", "gonzales-delgado-gabriel-robertino", "N", "N", 0, 0, "N", "N"], ["JP", "Guevara Ramírez, Jessica", "guevara-ramirez-jessica-roxana", "LIC", "LIC", 0, 0, "LE", "LE"], ["JP", "Guillén Valencia, Héctor", "guillen-valencia-hector", "N", "N", 0, 0, "N", "N"], ["JP", "Holguín Aguirre, James", "holguin-aguirre-james-arturo", "N", "S", 0, 0, "N", "S"], ["JP", "Isla Rojas, Azucena", "isla-rojas-azucena", "RET", "RET", 0, 0, "X", "X"], ["JP", "Jibaja Ramos, Luis", "jibaja-ramos-luis-angel", "N", "N", 0, 0, "N", "N"], ["JP", "Lavado Valdivia, Marino", "lavado-valdivia-marino-teofilo", "RET", "RET", 0, 0, "X", "X"], ["JP", "Manay Pillaca, Alejandro", "manay-pillaca-alejandro-jose", "RET", "RET", 0, 0, "X", "X"], ["JP", "Márquez Huanca, Analí", "marquez-huanca-anali", "PSV", "RET", 0, 0, "R", "X"], ["JP", "Palomino Casavilca, Catherin", "palomino-casavilca-catherin-norma", "AUS", "AUS", 0, 0, "X", "X"], ["JP", "Palomino Pacheco, Amalia", "palomino-pacheco-amalia-emilia", "RET", "RET", 0, 0, "X", "X"], ["JP", "Paredes Navarro, Yenifer", "paredes-navarro-yenifer-noelia", "RET", "RET", 0, 0, "X", "X"], ["JP", "Peña Córdova, Olver", "pena-cordova-olver", "N", "A", 0, 0, "N", "A"], ["JP", "Pérez Alccahuaman, Jesús", "perez-alccahuaman-jesus", "RET", "PSV", 0, 0, "X", "R"], ["JP", "Pérez Mallqui, Julián", "perez-mallqui-julian-luis", "AUS", "AUS", 0, 0, "X", "X"], ["JP", "Pérez Quispe, Jessica", "perez-quispe-jessica-sadith", "LIC", "LIC", 0, 0, "LSGH", "LSGH"], ["JP", "Poma Huamani, Haydee", "poma-huamani-haydee-celinda", "RET", "PSV", 0, 0, "X", "R"], ["JP", "Soto Ferrari, Luz", "soto-ferrari-luz-merida", "RET", "RET", 0, 0, "X", "X"], ["JP", "Sulca Castillo, Pilar", "sulca-castillo-pilar", "LIC", "LIC", 0, 0, "LE", "LE"], ["JP", "Tapullima Insapillo, Jacqueline", "tapullima-insapillo-jacqueline-viviana", "N", "A", 0, 0, "N", "A"], ["JP", "Tito Rojas, César", "tito-rojas-cesar-hugo", "RET", "RET", 0, 0, "X", "X"], ["JP", "Varas Seguín, Daniel", "varas-seguin-daniel-jefferson", "A", "A", 0, 0, "A", "A"], ["JP", "Villanueva Calderón, Juan", "villanueva-calderon-juan-amilcar", "RET", "PSV", 0, 0, "X", "R"], ["JP", "Zunini Yerren, Ernesto", "zunini-yerren-ernesto-alonzo", "RET", "RET", 0, 0, "X", "X"]];
+const LIC = {LE:'Licencia por enfermedad', LAP:'Licencia por asunto particular', LV:'Licencia por viaje', LSGH:'Licencia sin goce de haber'};
+const m4 = c => (c === 'PSV' || c === 'RET') ? 'NV' : c;
+const people = D.filter(d => d[3] !== 'P').map(d => ({p:d[0], n:d[1], f:d[2], cer:m4(d[3]), amp:m4(d[4]), kcer:d[7], kamp:d[8]}));
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const first = n => { const w = n.split(',')[0].split(' '); return w[0] === 'De' ? w.slice(0, 2).join(' ') : w[0]; };
+const FC = {}; D.forEach(d => { const f = first(d[1]); FC[f] = (FC[f] || 0) + 1; });
+const short = n => { if (FC[first(n)] < 2) return first(n); const s = n.split(',')[0], two = s.replace(/ de .*/, '').split(' ').slice(0, 2).join(' '); return two.includes(' ') ? two : s; };
+const ini = n => { const [s, f] = n.split(','); return ((f || '').trim()[0] + s.trim()[0]).toUpperCase(); };
+
+// Ejes ordenados de anti a pro REINFO. Ampliar: No es anti. Cerrar: Sí es anti.
+const ROWS = [['N','En contra de ampliar','anti'], ['A','Abstención',''], ['NV','Abandonó la sesión',''], ['S','A favor de ampliar','pro']];
+const COLS = [['S','A favor de cerrar','anti'], ['A','Abstención',''], ['NV','Abandonó la sesión',''], ['N','En contra de cerrar','pro']];
+const stance = (vote, which) => vote === 'A' ? 'abs' : (vote === 'S' || vote === 'N') ? (((which === 'amp') === (vote === 'N')) ? 'anti' : 'pro') : 'nv';
+const txt = (d, which) => { const v = d[which], k = which === 'amp' ? d.kamp : d.kcer;
+  return v === 'S' ? 'A favor' : v === 'N' ? 'En contra' : v === 'A' ? 'Abstención' : v === 'NV' ? 'Abandonó la sesión' : v === 'LIC' ? (LIC[k] || 'Licencia') : 'Ausente toda la sesión'; };
+const img = d => `<img loading="lazy" alt="" src="${IMG + esc(d.f)}.jpg" onerror="this.remove()">`;
+const dot = (d, i) => `<span class="dot" data-i="${i}" data-p="${d.p}" style="border-color:${P[d.p].c}"><span style="background:${P[d.p].c}">${ini(d.n)}</span>${img(d)}</span>`;
+
+/* Matriz */
+const mx = document.getElementById('mx');
+const inMx = people.map((d, i) => [d, i]).filter(([d]) => ROWS.some(r => r[0] === d.amp) && COLS.some(c => c[0] === d.cer));
+let h = `<div class="corner top"></div><div class="axis">Votación 2 · Cerrar el REINFO en 2026 →<small>Primer dictamen en minoría</small></div>`;
+h += `<div class="corner"></div><div class="vaxis">Votación 1 · Ampliar hasta 2027 ←<small>Dictamen en mayoría</small></div>`;
+COLS.forEach(([k, l, s]) => h += `<div class="h ${s}">${l}</div>`);
+ROWS.forEach(([rk, rl, rs]) => {
+  h += `<div class="rh ${rs}">${rl}</div>`;
+  COLS.forEach(([ck, cl, cs]) => {
+    const cell = inMx.filter(([d]) => d.amp === rk && d.cer === ck).sort((a, b) => PORD.indexOf(a[0].p) - PORD.indexOf(b[0].p));
+    const shade = (rs === 'anti' && cs === 'anti') ? ' anti' : (rs === 'pro' && cs === 'pro') ? ' pro' : (rk === 'N' && ck === 'N') ? ' key' : '';
+    h += `<div class="c${shade}">${cell.map(([d, i]) => dot(d, i)).join('')}${cell.length ? `<span class="n">${cell.length}</span>` : ''}</div>`;
+  });
+});
+mx.innerHTML = h;
+
+/* Leyenda con filtro */
+const leg = document.getElementById('leg');
+let on = null;
+leg.innerHTML = PORD.map(k => `<button data-k="${k}"><i style="background:${P[k].c}"></i>${P[k].n}</button>`).join('');
+leg.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  on = on === b.dataset.k ? null : b.dataset.k;
+  leg.querySelectorAll('button').forEach(x => x.classList.toggle('off', !!on && x.dataset.k !== on));
+  mx.classList.toggle('dim', !!on);
+  mx.querySelectorAll('.dot').forEach(x => x.classList.toggle('on', x.dataset.p === on));
+});
+
+/* Tooltip */
+const tip = document.getElementById('tip');
+const show = (d, x, y) => {
+  tip.innerHTML = `<b>${esc(d.n)}</b><br><span class="k">${P[d.p].n}</span><br>Ampliar: ${txt(d, 'amp')}<br>Cerrar: ${txt(d, 'cer')}`;
+  tip.style.display = 'block';
+  const w = tip.offsetWidth, hh = tip.offsetHeight;
+  tip.style.left = Math.min(x + 12, innerWidth - w - 8) + 'px';
+  tip.style.top = (y + 14 + hh > innerHeight ? y - hh - 10 : y + 14) + 'px';
+};
+const pick = el => people[+el.dataset.i];
+document.addEventListener('mousemove', e => { const el = e.target.closest('[data-i]'); if (el) show(pick(el), e.clientX, e.clientY); else tip.style.display = 'none'; });
+document.addEventListener('click', e => { const el = e.target.closest('[data-i]'); if (el) { const r = el.getBoundingClientRect(); show(pick(el), r.left, r.bottom); } });
+document.addEventListener('scroll', () => tip.style.display = 'none', {passive: true});
+
+/* Ni ampliar ni cerrar */
+document.getElementById('nn').textContent = people.filter(d => d.amp === 'N' && d.cer === 'N').map(d => `${short(d.n)} (${d.p})`).join(', ');
+
+/* Tabla por bancada */
+const cnt = (arr, k) => { const c = {S:0, N:0, A:0, NV:0}; arr.forEach(d => { if (d[k] === 'S' || d[k] === 'N' || d[k] === 'A') c[d[k]]++; else c.NV++; }); return c; };
+const all = D.map(d => ({p:d[0], cer:d[3], amp:d[4]}));
+const z = v => v ? v : `<span class="z">0</span>`;
+let t = `<thead><tr><th></th><th></th><th class="g sep" colspan="4">Ampliar (mayoría)</th><th class="g sep" colspan="4">Cerrar (minoría)</th></tr>
+<tr><th>Bancada</th><th>Miembros</th><th class="sep">Sí</th><th>No</th><th>Abst.</th><th>No votó</th><th class="sep">Sí</th><th>No</th><th>Abst.</th><th>No votó</th></tr></thead><tbody>`;
+const row = (name, color, arr, cls) => {
+  const a = cnt(arr, 'amp'), b = cnt(arr, 'cer');
+  return `<tr${cls ? ` class="${cls}"` : ''}><td>${color ? `<i style="background:${color}"></i>` : ''}${name}</td><td>${arr.length}</td><td class="sep">${z(a.S)}</td><td>${z(a.N)}</td><td>${z(a.A)}</td><td>${z(a.NV)}</td><td class="sep">${z(b.S)}</td><td>${z(b.N)}</td><td>${z(b.A)}</td><td>${z(b.NV)}</td></tr>`;
+};
+PORD.forEach(k => t += row(P[k].n, P[k].c, all.filter(d => d.p === k)));
+t += row('Total', '', all, 'tot') + '</tbody>';
+document.getElementById('tb').innerHTML = t;
+
+/* Bandos */
+const voted = v => v === 'S' || v === 'N' || v === 'A';
+const CAMPS = [
+  {name:'Cerraron el REINFO', sub:'En contra de ampliar y a favor de cerrar', f:d => d.amp === 'N' && d.cer === 'S'},
+  {name:'Contra ampliar, abstención en cerrar', sub:'En contra de ampliar y se abstuvo de cerrar', f:d => d.amp === 'N' && d.cer === 'A'},
+  {name:'Ni ampliar ni cerrar', sub:'En contra de los dos dictámenes', f:d => d.amp === 'N' && d.cer === 'N'},
+  {name:'Se abstuvieron en las dos', sub:'Abstención en ampliar y en cerrar', f:d => d.amp === 'A' && d.cer === 'A'},
+  {name:'Abandonaron la sesión', sub:'Marcaron asistencia en la sesión y no votaron ninguna de las dos', f:d => d.amp === 'NV' && d.cer === 'NV'},
+  {name:'Abstención en ampliar, contra el cierre', sub:'Se abstuvieron de ampliar y votaron en contra de cerrar', f:d => d.amp === 'A' && d.cer === 'N'},
+  {name:'Defendieron el REINFO', sub:'A favor de ampliar y en contra de cerrar', f:d => d.amp === 'S' && d.cer === 'N'},
+  {name:'Con licencia', sub:'Licencia durante toda la sesión', f:d => d.amp === 'LIC', nv:true},
+  {name:'Ausentes', sub:'No marcaron asistencia en toda la sesión', f:d => d.amp === 'AUS', nv:true}
+];
+const parties = g => PORD.filter(k => g.some(d => d.p === k)).map(k => `${g.filter(d => d.p === k).length} ${k}`).join(', ');
+const face = (d, i) => `<div class="face" tabindex="0" data-i="${i}" style="--pc:${P[d.p].c}"><div class="ph"><span>${ini(d.n)}</span>${img(d)}</div><div class="nm">${esc(short(d.n))}</div><div class="tray"><span class="vd v-${stance(d.amp, 'amp')}"></span><span class="vd v-${stance(d.cer, 'cer')}"></span></div></div>`;
+let ch = '', seen = 0;
+CAMPS.forEach(c => {
+  const g = people.map((d, i) => [d, i]).filter(([d]) => c.f(d)).sort((a, b) => PORD.indexOf(a[0].p) - PORD.indexOf(b[0].p));
+  seen += g.length;
+  if (!g.length) return;
+  ch += `<div class="camp${c.nv ? ' nv' : ''}"><div><div class="camp-name">${c.name}</div><div class="camp-sub"><span class="n">${g.length}</span>${c.sub} · ${parties(g.map(x => x[0]))}</div></div><div class="faces">${g.map(([d, i]) => face(d, i)).join('')}</div></div>`;
+});
+document.getElementById('camps').innerHTML = ch;
+document.documentElement.dataset.bandos = seen;
+}
+</script>
+</body>
+</html>
