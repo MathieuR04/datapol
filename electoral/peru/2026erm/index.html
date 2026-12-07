@@ -379,6 +379,45 @@ tr.mas[hidden]{display:none}
 .lista .envuelve{border-top:1px solid var(--linea)}
 @media(max-width:560px){h1{font-size:16px}.env{padding:12px 12px 70px}
   .top{margin:0 -12px 4px;padding:9px 12px}}
+/* --- segunda vuelta regional (SER 2026) --- */
+.sv-aviso{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--tinta);color:var(--fondo);
+  padding:10px 14px;border-radius:3px;text-decoration:none;margin:0 0 14px;font-size:12.5px}
+.sv-aviso b{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:18px;letter-spacing:.04em}
+.sv-aviso .ir{margin-left:auto;font-weight:700;font-size:11px;letter-spacing:.06em}
+.sv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px}
+.sv-card{background:var(--panel);border:1px solid var(--linea);border-radius:3px;padding:12px 14px;
+  text-decoration:none;display:block;color:inherit}
+.sv-card:hover{border-color:var(--tinta)}
+.sv-card h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:22px;margin:0;
+  letter-spacing:.03em;line-height:1;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.sv-card h3 .sub{font-family:Inter,sans-serif;font-size:10.5px}
+.sv-c{display:grid;grid-template-columns:30px 1fr auto;gap:2px 9px;align-items:center;margin-top:9px}
+.sv-c .nom{font-weight:600;font-size:12px;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sv-c .org-n{font-size:9.5px;text-transform:uppercase;letter-spacing:.03em;color:var(--suave);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sv-c .pc{font-family:'Bebas Neue',Impact,sans-serif;font-size:24px;line-height:1;text-align:right}
+.sv-duelo{position:relative;height:12px;border-radius:2px;overflow:hidden;display:flex;margin-top:10px;background:var(--vacio)}
+.sv-duelo i{display:block;height:100%}
+.sv-duelo::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;border-left:1.5px solid var(--tinta)}
+.sv-proy{font-size:11px;color:var(--suave);margin-top:7px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.sv-proy b{color:var(--tinta)}
+.sv-chip{font-size:9px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:2px 6px;
+  border-radius:2px;background:var(--ok);color:#fff;white-space:nowrap}
+.sv-chip.no{background:transparent;color:var(--suave);border:1px solid var(--linea-fuerte)}
+.sv-cara{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sv-lado{background:var(--panel);border:1px solid var(--linea);border-top:4px solid;border-radius:3px;padding:12px 14px}
+.sv-lado .foto{width:56px;height:56px;border-radius:50%;object-fit:cover;background:var(--vacio);float:right;margin-left:8px}
+.sv-lado .big{font-family:'Bebas Neue',Impact,sans-serif;font-size:44px;line-height:1}
+.sv-lado .lab{font-size:9.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--suave)}
+.sv-rango{position:relative;height:30px;margin:14px 0 4px;background:var(--vacio);border-radius:2px}
+.sv-rango .ic{position:absolute;top:8px;height:14px;opacity:.35}
+.sv-rango .med{position:absolute;top:3px;height:24px;width:3px;margin-left:-1.5px}
+.sv-rango .cnt{position:absolute;top:0;height:30px;width:0;border-left:2px dashed var(--tinta)}
+.sv-rango .mitad{position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--tinta)}
+.sv-ejes{display:flex;justify-content:space-between;font-size:10px;color:var(--suave)}
+.sv-nota{font-size:11.5px;color:var(--suave);margin-top:8px;line-height:1.5}
+.sv-serie{width:100%;height:auto;display:block}
+@media(max-width:560px){.sv-cara{grid-template-columns:1fr}.sv-lado .big{font-size:36px}}
 </style></head><body>
 
 <!-- Barra del sitio. Markup idéntico al de `electoral/peru/2026eg/segunda-vuelta`;
@@ -414,6 +453,7 @@ if (window.initNav && window.PROC) initNav('peru', window.PROC, 'resultados');
      lecturas armadas encima de esos datos y van en azul, después de un rótulo,
      para que no se confunda un tablero editorial con el cómputo oficial. -->
 <div class="mode-bar">
+  <a class="mode-tab" href="#/segunda" data-r="/segunda" style="color:var(--terra)">2.ª VUELTA · EN VIVO</a>
   <a class="mode-tab" href="#/" data-r="/">RESUMEN</a>
   <a class="mode-tab" href="#/buscador" data-r="/buscador">BUSCADOR</a>
   <a class="mode-tab" href="#/electos" data-r="/electos">ELECTOS</a>
@@ -879,6 +919,10 @@ async function vistaNacional(){
           ${celdas(o)}</tr>`).join('');
     }).join('')+`</tbody></table></div>`;
 
+  if(!SEG) await svCarga();
+  if(SEG) h=`<a class="sv-aviso" href="#/segunda"><b>Segunda vuelta regional · en vivo</b>
+    <span>15 regiones · ${P(SEG.total.pct_actas)} de actas · ${SEG.electos} ganadores proyectados</span>
+    <span class="ir">VER RESULTADOS →</span></a>`+h;
   $('vista').innerHTML=h;
 
   const porUbigeo={}; for(const c of n.por_carrera||[]) porUbigeo[c.tipo+c.ubigeo]=c;
@@ -2784,6 +2828,229 @@ async function vistaPartido(clave){
       nomEsc?`<td class="n">${F(x.e)} de ${F(x.n)}</td>`:''}</tr>`).join('')+`</tbody></table></div>`;
 }
 
+// ------------------------------------------------- vista: segunda vuelta
+// Segunda elección regional del 6 de diciembre (SER 2026): 15 regiones.
+// Lee `segunda.json` (07b_publica_segunda.py). Cómputo oficial de la ONPE y
+// proyección propia: cara a cara de 1.ª vuelta por distrito + swing observado.
+let SEG=null;
+const svCarga=async()=>{ try{ SEG=await j('segunda.json') }catch(e){ SEG=null } return SEG };
+const PV=x=>x==null?'—':(100*x).toFixed(1)+'%';
+// Si los dos finalistas comparten color (dos azules), el segundo va con su tono claro.
+function svColores(r){
+  const a=r.candidatos[0], b=r.candidatos[1];
+  const ca=colorDe(a.codigo), cb0=colorDe(b.codigo);
+  // Dos tonos parecidos (verde azulado contra verde gris) no se distinguen en el
+  // mapa: el segundo pasa a azul o terracota, el que más se aleje del primero.
+  const rgb=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16));
+  const dist=(x,y)=>{const p=rgb(x),q=rgb(y);return Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2])};
+  let cb=cb0;
+  if(dist(ca,cb0)<110){
+    const alt=[css('--s2'),css('--s1'),'#6b3f8f'];
+    cb=alt.sort((x,y)=>dist(ca,y)-dist(ca,x))[0];
+  }
+  return [ca, cb];
+}
+function svRotulo(r){
+  if(r.estado==='electo'){
+    return `<span class="sv-chip">${r.computo.pct_actas>=1?'GANADOR':'GANADOR PROYECTADO'}</span>`;
+  }
+  return `<span class="sv-chip no">EN DISPUTA</span>`;
+}
+function svCabecera(){
+  if(!SEG) return;
+  const t=SEG.total;
+  $('avance').textContent=`${P(t.pct_actas)} · ${F(t.actas_contabilizadas)}/${F(t.actas_total)}`;
+  $('avanceBarra').style.width=(100*(t.pct_actas||0)).toFixed(1)+'%';
+  const st=(l,v,hi)=>`<div class="hstat"><span class="hstat-lab">${l}</span>
+    <span class="hstat-val${hi?' hi':''}">${v}</span></div>`;
+  $('cabStats').innerHTML = st('Regiones','15')+st('Votos emitidos',F(t.emitidos||0))+
+    st('Ganadores',`${SEG.electos} de 15`,true);
+}
+function svHora(iso){
+  try{ return new Date(iso).toLocaleString('es-PE',{timeZone:'America/Lima',
+    day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}) }catch(e){ return iso }
+}
+function svCard(r){
+  const [ca,cb]=svColores(r), p=r.proyeccion, [a,b]=r.candidatos;
+  const fila=(c,col)=>`<span class="pill" style="background:${col}"></span>
+    <span style="min-width:0"><div class="nom">${esc(c.candidato||'—')}</div>
+    <div class="org-n">${esc(c.organizacion)}</div></span>
+    <span class="pc">${PV(c.pct)}</span>`;
+  const pa=a.pct??.5;
+  return `<a class="sv-card" href="#/segunda/${r.ubigeo}">
+    <h3>${esc(r.nombre)} <span class="sub">${P(r.computo.pct_actas)} actas</span></h3>
+    <div class="sv-c">${fila(a,ca)}${fila(b,cb)}</div>
+    <div class="sv-duelo" title="Votos válidos contados">
+      <i style="width:${(100*pa).toFixed(2)}%;background:${ca}"></i>
+      <i style="width:${(100*(1-pa)).toFixed(2)}%;background:${cb}"></i></div>
+    <div class="sv-proy">${p
+      ? `<span>Proyección <b>${PV(p.pct[0][0])}</b> – <b>${PV(p.pct[1][0])}</b></span>
+         <span>P(gana) <b>${PV(Math.max(...p.p_gana))}</b> ${esc((p.p_gana[0]>=p.p_gana[1]?a:b).candidato?.split(' ').slice(-2).join(' ')||'')}</span>`
+      : '<span>Sin votos contados</span>'} ${svRotulo(r)}</div></a>`;
+}
+async function vistaSegunda(ubi){
+  if(!SEG) await svCarga();
+  if(!SEG){ $('vista').innerHTML='<div class="aviso">Todavía no hay resultados de la segunda vuelta.</div>'; return }
+  svCabecera();
+  if(ubi) return vistaSegundaRegion(ubi);
+  const regs=[...SEG.regiones].sort((x,y)=>x.nombre.localeCompare(y.nombre,'es'));
+  let h=`<h1>Segunda vuelta regional</h1>
+    <div class="sub">6 de diciembre de 2026 · 15 gobiernos regionales · cómputo ONPE al
+    ${svHora(SEG.generado)} · ${P(SEG.total.pct_actas)} de actas contabilizadas</div>
+    <h2>Mapa</h2><div class="mapa" id="mapaSV"></div><div id="leySV"></div>
+    <h2>Las 15 regiones</h2><div class="sv-grid">${regs.map(svCard).join('')}</div>
+    <p class="sv-nota">El porcentaje grande es el cómputo oficial de la ONPE sobre votos
+    válidos. La <b>proyección</b> estima el resultado al 100%: completa cada distrito con
+    lo que falta contar, partiendo de cómo votó ese distrito entre los mismos dos
+    candidatos en primera vuelta y del cambio que ya se observa en su provincia y su
+    región. Un ganador se proyecta cuando gana en el ${P(SEG.conf)} de ${F(4000)}
+    simulaciones, con al menos el 10% de las actas contadas.</p>`;
+  $('vista').innerHTML=h;
+  setTimeout(async()=>{
+    const cont=$('mapaSV'); if(!cont) return;
+    try{
+      const gj=await j('geo/nacional-01.geojson'); const m=creaMapa(cont);
+      const por={}; SEG.regiones.forEach(r=>por[r.ubigeo]=r);
+      agregaCapa(m, gj, u=>{
+        const r=por[u];
+        if(!r) return {color:css('--vacio'), texto:`<span class="tt-est">ELIGIÓ EN PRIMERA VUELTA</span>`};
+        const [ca,cb]=svColores(r), [a,b]=r.candidatos;
+        if(!(a.votos+b.votos)) return {color:css('--vacio'), href:'#/segunda/'+u,
+          texto:`<span class="tt-est">SIN ACTAS</span>`};
+        const lider=a.votos>=b.votos?0:1, c=r.candidatos[lider];
+        const col=lider?cb:ca;
+        return {color:r.estado==='electo'?col:mezcla(css('--vacio'),col,.42), href:'#/segunda/'+u,
+          texto:`<span class="tt-est">${P(r.computo.pct_actas)} de actas · ${r.estado==='electo'?'ganador proyectado':'adelante en el cómputo'}</span>`+
+            `<span class="tt-cand">${esc(c.candidato)} · ${PV(c.pct)}</span><span class="tt-org">${esc(c.organizacion)}</span>`};
+      }, {peso:1.2});
+      $('leySV').innerHTML=`<div class="leyenda"><span class="it">Color lleno: ganador proyectado</span>
+        <span class="it">Color claro: adelante en el cómputo, sin proyección firme</span>
+        <span class="it"><span class="punto" style="background:var(--vacio);border:1px solid var(--linea-fuerte)"></span>Eligió en primera vuelta</span></div>`;
+    }catch(e){ cont.remove() }
+  },0);
+}
+function svSerie(r, ca, cb){
+  const s=(r.serie||[]).filter(x=>x[3]!=null);
+  if(s.length<2) return '';
+  const W=640,H=150,pl=34,pr=8,pt=10,pb=22;
+  const xs=s.map(x=>x[1]), x0=Math.min(...xs), x1=Math.max(...xs, x0+0.01);
+  const X=v=>pl+(W-pl-pr)*(v-x0)/(x1-x0), Y=v=>pt+(H-pt-pb)*(1-v);
+  const linea=(k,col,dash)=>`<polyline fill="none" stroke="${col}" stroke-width="2" ${dash?'stroke-dasharray="4 3"':''}
+    points="${s.map(x=>X(x[1]).toFixed(1)+','+Y(x[k]).toFixed(1)).join(' ')}"/>`;
+  const ej=[0,.25,.5,.75,1].map(v=>`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--linea)" ${v===.5?'stroke="var(--tinta)"':''}/>
+    <text x="${pl-5}" y="${Y(v)+3}" font-size="10" text-anchor="end" fill="var(--suave)">${v*100}%</text>`).join('');
+  return `<h2>Evolución</h2><svg class="sv-serie" viewBox="0 0 ${W} ${H}" role="img"
+    aria-label="Probabilidad de ganar y porcentaje contado según avance de actas">${ej}
+    ${linea(3,ca,false)}${linea(2,ca,true)}
+    <text x="${pl}" y="${H-6}" font-size="10" fill="var(--suave)">${P(x0)} de actas</text>
+    <text x="${W-pr}" y="${H-6}" font-size="10" text-anchor="end" fill="var(--suave)">${P(x1)}</text></svg>
+    <div class="leyenda" style="border:0;padding-top:4px"><span class="it">— P(gana) ${esc(r.candidatos[0].candidato)}</span>
+    <span class="it">- - % de votos válidos contados</span></div>`;
+}
+async function vistaSegundaRegion(ubi){
+  const r=SEG.regiones.find(x=>x.ubigeo===ubi);
+  if(!r){ $('vista').innerHTML='<div class="aviso">Esa región no va a segunda vuelta.</div>'; return }
+  const [ca,cb]=svColores(r), cols=[ca,cb], p=r.proyeccion, co=r.computo;
+  let h=`<div class="sub"><a href="#/segunda">← Segunda vuelta · 15 regiones</a></div>
+    <h1>Gobierno regional de ${esc(r.nombre)}</h1>
+    <div class="sub">Segunda vuelta · ${P(co.pct_actas)} de actas contabilizadas
+    (${F(co.actas_contabilizadas)} de ${F(co.actas_total)})${co.actas_jee?` · ${F(co.actas_jee)} en el JEE`:''}
+    · ONPE al ${svHora(SEG.generado)} ${svRotulo(r)}</div>
+    <div class="sv-cara" style="margin-top:14px">`+r.candidatos.map((c,i)=>`
+      <div class="sv-lado" style="border-top-color:${cols[i]}">
+        ${c.foto?`<img class="foto" src="${esc(c.foto)}" alt="" loading="lazy" onerror="this.remove()">`:''}
+        <div style="font-weight:700">${esc(c.candidato||'—')}</div>
+        <div class="org" style="margin:3px 0 10px">${c.logo?`<img class="logo" src="${esc(c.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}
+          <span class="lab">${esc(c.organizacion)}</span></div>
+        <div class="lab">Cómputo ONPE</div><div class="big">${PV(c.pct)}</div>
+        <div class="sub">${F(c.votos)} votos · 1.ª vuelta ${PV(c.pct_1v)}</div>
+        ${p?`<div class="lab" style="margin-top:10px">Proyección al 100%</div>
+          <div style="font-size:15px"><b>${PV(p.pct[i][0])}</b>
+          <span class="sub">(90%: ${PV(Math.min(p.pct[i][1],p.pct[i][2]))}–${PV(Math.max(p.pct[i][1],p.pct[i][2]))})</span></div>
+          <div class="sub">Gana en el <b>${PV(p.p_gana[i])}</b> de las simulaciones</div>`:''}
+      </div>`).join('')+`</div>`;
+  if(p){
+    const lo=Math.min(p.pct[0][1],p.pct[0][2]), hi=Math.max(p.pct[0][1],p.pct[0][2]);
+    // Escala centrada en 50% y simétrica, para que el cruce de la mitad se lea.
+    const span=Math.max(.1, Math.abs(lo-.5)+.03, Math.abs(hi-.5)+.03, Math.abs((r.candidatos[0].pct??.5)-.5)+.03);
+    const X=v=>(100*(v-(.5-span))/(2*span)).toFixed(2)+'%';
+    h+=`<h2>Proyección</h2>
+      <div class="sv-rango"><span class="mitad"></span>
+        <span class="ic" style="left:${X(lo)};width:calc(${X(hi)} - ${X(lo)});background:${p.pct[0][0]>=.5?ca:cb}"></span>
+        <span class="med" style="left:${X(p.pct[0][0])};background:${p.pct[0][0]>=.5?ca:cb}"></span>
+        ${r.candidatos[0].pct!=null?`<span class="cnt" style="left:${X(r.candidatos[0].pct)}"></span>`:''}</div>
+      <div class="sv-ejes"><span>${PV(.5-span)} ${esc(r.candidatos[0].candidato?.split(' ')[0]||'')}</span><span>50%</span><span>${PV(.5+span)}</span></div>
+      <p class="sv-nota">Porcentaje de ${esc(r.candidatos[0].candidato)} sobre votos válidos.
+      Barra: intervalo del 90% de la proyección; trazo grueso: mediana; línea punteada: cómputo actual.
+      Votos válidos esperados al cierre: ${F(p.validos_esperados)}.</p>`;
+  }
+  h+=svSerie(r, ca, cb);
+  h+=`<h2>Por distrito</h2>
+    <div class="tabs" id="svModo">
+      <button class="tab" data-k="res" aria-pressed="true">Quién va adelante</button>
+      <button class="tab" data-k="cam" aria-pressed="false">Cambio frente a 1.ª vuelta</button>
+      <button class="tab" data-k="av" aria-pressed="false">Avance del conteo</button></div>
+    <div class="mapa" id="mapaSVR"></div><div id="leySVR"></div>
+    <div class="envuelve" style="margin-top:12px"><table><thead><tr><th>Distrito</th><th>Provincia</th>
+      <th class="n">Actas</th><th class="n">${esc(r.candidatos[0].candidato?.split(' ')[0]||'A')}</th>
+      <th class="n">${esc(r.candidatos[1].candidato?.split(' ')[0]||'B')}</th><th class="n">Cara a cara 1.ª v.</th></tr></thead><tbody>`+
+    [...r.distritos].sort((x,y)=>(y.votos[0]+y.votos[1])-(x.votos[0]+x.votos[1]))
+      .map(d=>{const v=d.votos[0]+d.votos[1];
+        return `<tr><td>${esc(d.nombre)}</td><td>${esc(d.provincia)}</td>
+          <td class="n">${d.actas_total?P(d.actas/d.actas_total):'—'}</td>
+          <td class="n">${v?PV(d.votos[0]/v):'—'}</td><td class="n">${v?PV(d.votos[1]/v):'—'}</td>
+          <td class="n">${d.base_1v!=null?PV(d.base_1v)+' – '+PV(1-d.base_1v):'—'}</td></tr>`}).join('')+
+    `</tbody></table></div>
+    <p class="sv-nota">«Cara a cara 1.ª v.»: los votos de primera vuelta de estos dos candidatos,
+    como porcentaje de la suma de los dos. Es la base desde la que se proyecta cada distrito
+    que todavía no cuenta.</p>`;
+  $('vista').innerHTML=h;
+  const porU={}; r.distritos.forEach(d=>porU[d.ubigeo]=d);
+  let m=null, capa=null;
+  const mezclaHex=(c,t)=>mezcla(css('--vacio'),c,t);
+  async function pinta(modo){
+    const cont=$('mapaSVR'); if(!cont) return;
+    try{
+      const gj=await j(`geo/01-${ubi}-dist.geojson`);
+      if(!m) m=creaMapa(cont);
+      if(capa) m.removeLayer(capa);
+      capa=agregaCapa(m, gj, u=>{
+        const d=porU[u];
+        if(!d) return {color:css('--vacio'), texto:`<span class="tt-est">NO ELIGE GOBERNADOR REGIONAL</span>`};
+        const v=d.votos[0]+d.votos[1], av=d.actas_total?d.actas/d.actas_total:0;
+        const fila=i=>`<span class="tt-cand">${esc(r.candidatos[i].candidato)} · ${v?PV(d.votos[i]/v):'—'}</span>`;
+        const txt=`<span class="tt-est">${d.provincia} · ${P(av)} de actas</span>`+fila(0)+fila(1)+
+          (d.base_1v!=null?`<span class="tt-org">1.ª vuelta, cara a cara: ${PV(d.base_1v)} – ${PV(1-d.base_1v)}</span>`:'');
+        if(modo==='av') return {color:mezclaHex(css('--tinta'), .12+.88*av), texto:txt};
+        if(!v) return {color:css('--vacio'), texto:`<span class="tt-est">SIN ACTAS</span>`+
+          (d.base_1v!=null?`<span class="tt-org">1.ª vuelta, cara a cara: ${PV(d.base_1v)} – ${PV(1-d.base_1v)}</span>`:'')};
+        const sa=d.votos[0]/v;
+        if(modo==='cam'){
+          if(d.base_1v==null) return {color:css('--vacio'), texto:txt};
+          const dlt=sa-d.base_1v, t=Math.min(1,Math.abs(dlt)/.25);
+          return {color:mezclaHex(dlt>=0?ca:cb,.15+.85*t),
+            texto:txt+`<span class="tt-org">Cambio: ${dlt>=0?'+':''}${(100*dlt).toFixed(1)} pts para ${esc(r.candidatos[0].candidato)}</span>`};
+        }
+        const t=Math.min(1,Math.abs(sa-.5)/.3);
+        return {color:mezclaHex(sa>=.5?ca:cb,.3+.7*t), texto:txt};
+      }, {peso:.6});
+      await contorno(m, `geo/01-${ubi}.geojson`, 1.5);
+      const ley={res:`Color del que va adelante; más intenso, más ventaja. Gris: sin actas.`,
+        cam:`Hacia quién se movió el distrito respecto de su cara a cara de 1.ª vuelta (más intenso, más movimiento).`,
+        av:`Más oscuro, más actas contabilizadas.`}[modo];
+      $('leySVR').innerHTML=`<div class="leyenda"><span class="it"><span class="punto" style="background:${ca}"></span>${esc(r.candidatos[0].candidato)}</span>
+        <span class="it"><span class="punto" style="background:${cb}"></span>${esc(r.candidatos[1].candidato)}</span><span class="it">${ley}</span></div>`;
+    }catch(e){ console.error(e) }
+  }
+  document.querySelectorAll('#svModo .tab').forEach(b=>b.onclick=()=>{
+    document.querySelectorAll('#svModo .tab').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+    SV_MODO=b.dataset.k; pinta(SV_MODO);
+  });
+  if(SV_MODO!=='res') document.querySelectorAll('#svModo .tab').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.k===SV_MODO)));
+  setTimeout(()=>pinta(SV_MODO),0);
+}
+let SV_MODO='res';
+
 // -------------------------------------------------------------------- rutas
 async function enruta(cambioDeRuta=true){
   const r=location.hash.replace(/^#/,'')||'/';
@@ -2800,6 +3067,8 @@ async function enruta(cambioDeRuta=true){
   // está leyendo la tabla de regidores hace la página inusable justo la noche
   // en que más se lee.
   const y = (cambioDeRuta && !mismaRuta) ? 0 : scrollY;
+  if(r==='/segunda' || r.startsWith('/segunda/')){
+    await vistaSegunda(r.slice('/segunda/'.length)||null); scrollTo(0,y); return; }
   if(m){ await vistaCarrera(m[1]); }
   else if(r==='/lima'){ await vistaLima(); }
   else if(r==='/electos'){ await vistaElectos(); }
@@ -2837,8 +3106,11 @@ async function refresca(){
   if(document.hidden){ proximo(); return }   // pestaña en segundo plano: no pedir
   try{
     const nuevo=await j('nacional.json');
-    const cambio=!NAC||nuevo.generado!==NAC.generado;
-    NAC=nuevo; cabecera();
+    let cambio=!NAC||nuevo.generado!==NAC.generado;
+    NAC=nuevo;
+    const antes=SEG&&SEG.generado; await svCarga();
+    if(SEG && SEG.generado!==antes && (RUTA_ACTUAL||'').startsWith('/segunda')) cambio=true;
+    cabecera();
     if(cambio) await enruta(false);
   }catch(e){
     $('pulso').className='pulso off';
@@ -2855,6 +3127,7 @@ document.addEventListener('visibilitychange',()=>{ if(!document.hidden) refresca
 // la barra cambiaba al navegar, el mismo sitio mostraba dos magnitudes distintas
 // sin decir cuál, y no se sabía si el 100% era del país o del distrito.
 function cabecera(){
+  if(SEG && (RUTA_ACTUAL||'').startsWith('/segunda')){ svCabecera(); return }
   const c = {pct_actas:NAC.pct, electores_habiles:NAC.electores_habiles,
              votos_emitidos:NAC.votos_emitidos};
   // Porcentaje y recuento, nada más. Antes esta zona llevaba además cuántas
