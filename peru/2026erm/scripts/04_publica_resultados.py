@@ -144,12 +144,32 @@ def escenario(v: np.ndarray, orgs: list[str], tipo: str) -> tuple:
 class Planchas:
     """Candidatos por (carrera, lista), en orden, con la ficha de la página."""
 
-    def __init__(self, ruta: Path):
+    def __init__(self, ruta: Path, proclamaciones: Path | None = None):
         p = pd.read_parquet(ruta)
         p = p.astype(object).where(p.notna(), None)
         self._idx: dict[tuple[str, str], list[dict]] = defaultdict(list)
         for r in p.to_dict("records"):
             self._idx[(r["race_id"], f"jne-{r['id_jne']}")].append(r)
+        # REELECCIÓN ENCUBIERTA. Si la lista ganadora perdió a su candidato a
+        # alcalde y la encabeza como teniente alcalde quien es alcalde 2023-2026,
+        # el JNE (Res. 4557-2026-JNE) no lo proclama alcalde: queda como primer
+        # regidor y la alcaldía va a quien el JEE proclame (la 2.ª de la lista).
+        # La fila «-ALC» que 00j crea por promoción se reemplaza por esa persona;
+        # el bloqueado conserva su fila de regidor, y el reparto lo nombra solo.
+        self.proclamado: dict[str, dict] = {}
+        if proclamaciones is not None and proclamaciones.exists():
+            for x in pd.read_csv(proclamaciones, dtype=str).fillna("").to_dict("records"):
+                filas = self._idx.get((x["race_id"], f"jne-{x['id_jne']}"), [])
+                nueva = next((r for r in filas if str(r["cand_id"]) == x["cand_id_proclamado"]), None)
+                i_alc = next((i for i, r in enumerate(filas)
+                              if str(r["cand_id"]).endswith("-ALC")), None)
+                if nueva is None or i_alc is None:
+                    print(f"AVISO proclamaciones_jne: {x['race_id']} no cuadra con la plancha")
+                    continue
+                filas[i_alc] = {**nueva, "cand_id": f"{nueva['cand_id']}-ALC",
+                                "cargo": filas[i_alc]["cargo"], "posicion": 0,
+                                "origen_candidatura": "proclamacion_jne"}
+                self.proclamado[x["race_id"]] = x
         # Entradas del allocator, en código de página (`jne-…`).
         self.disp: dict[str, dict[str, int]] = {}
         self.prom: dict[str, dict[str, int]] = {}
@@ -208,7 +228,23 @@ def main(argv: list[str] | None = None) -> int:
     dis = pd.read_csv(D / "reference/distritos.csv", dtype=str).fillna("")
     meta = json.loads((D / "meta.json").read_text())
     catalogo = {c["race_id"]: c for c in meta["carreras"]}
-    planchas = Planchas(D / "reference/planchas_2026.parquet")
+    planchas = Planchas(D / "reference/planchas_2026.parquet",
+                        D / "reference/proclamaciones_jne.csv")
+
+    # Desenlaces que el cómputo no da: lo resuelto por el JEE/JNE después del
+    # último corte de la ONPE (nulidades, sorteos, actas observadas) y la
+    # segunda elección regional del 6 de diciembre (`segunda.json`, 07b).
+    finales = {}
+    f_fin = D / "reference/resultados_finales_1v.csv"
+    if f_fin.exists():
+        finales = {x["race_id"]: x for x in
+                   pd.read_csv(f_fin, dtype=str).fillna("").to_dict("records")}
+    segunda = {}
+    f_seg = D / "segunda.json"
+    if f_seg.exists():
+        for x in json.loads(f_seg.read_text())["regiones"]:
+            if x.get("estado") == "electo" and x.get("ganador"):
+                segunda[x["race_id"]] = x
 
     # Padrón por distrito (locales de la ONPE, SAIP 292325) y actas por
     # distrito (maestro de mesas): las dos cosas que se saben antes de la noche.
@@ -507,6 +543,26 @@ def main(argv: list[str] | None = None) -> int:
                     partes = mo.split("|")
                     estado, quienes = partes[0], partes[1:]
 
+        doc["desenlace"] = None
+        if rid in finales:
+            x = finales[rid]
+            if x["estado"] == "anulada":
+                estado, quienes = SIN_RESULTADO, []
+                doc["anulada"] = True
+            else:
+                estado, quienes = ELECTO, [x["ganador"]]
+            doc["desenlace"] = {"tipo": x["estado"], "nota": x["nota"], "fuente": x["fuente"]}
+        elif rid in segunda:
+            x = segunda[rid]
+            estado, quienes = ELECTO, [x["ganador"]]
+            final = x["computo"]["pct_actas"] >= 1
+            doc["desenlace"] = {"tipo": "segunda_vuelta",
+                                "nota": ("Ganó la segunda elección regional del 6 de diciembre"
+                                         if final else
+                                         "Ganador proyectado de la segunda elección regional "
+                                         f"del 6 de diciembre ({100 * x['computo']['pct_actas']:.1f}% de actas)"),
+                                "fuente": f"#/segunda/{x['ubigeo']}"}
+
         # Ledger: toda llamada nueva y toda revocación quedan escritas.
         ant = previo.get(rid) or {}
         ant_k = "|".join([ant.get("estado", POR_DEFINIR), *ant.get("quienes", [])])
@@ -536,6 +592,18 @@ def main(argv: list[str] | None = None) -> int:
             titular = (planchas.de(rid, gan, cat.get("cargo_ejecutivo") or "", 1)
                        if estado == ELECTO and gan else [])
             dni_ej = {str(c["dni"]) for c in titular}
+            pj = planchas.proclamado.get(rid)
+            ej["nota"] = None
+            if pj and estado == ELECTO and gan == f"jne-{pj['id_jne']}":
+                ej["nota"] = (f"{pj['nombre_bloqueado']} encabezó la lista como teniente alcalde, "
+                              "pero es alcalde 2023-2026 y el JNE no permite la reelección inmediata "
+                              "(Res. 4557-2026-JNE): queda como primer regidor. "
+                              + (f"En su lugar se proclamó a {pj['nombre_proclamado']}, "
+                                 "segundo puesto de la lista. "
+                                 if pj["estado"] == "proclamado" else
+                                 f"Corresponde a {pj['nombre_proclamado']}, segundo puesto de "
+                                 f"la lista; la proclamación seguía pendiente al {pj['al']}. ")
+                              + pj["resolucion"] + ".")
             ej.update({"estado": estado, "organizacion": gan,
                        "organizacion_nombre": org_de[gan]["nombre"] if gan in org_de else None,
                        "organizacion_logo": org_de[gan].get("logo") if gan in org_de else None,
