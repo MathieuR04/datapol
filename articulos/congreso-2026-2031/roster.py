@@ -51,6 +51,9 @@ GRUPOS = {
     "renovacion-popular": ("RP", "Renovación Popular"),
     "partido-civico-obras": ("PCO", "Partido Cívico Obras"),
     "ahora-nacion": ("AN", "Ahora Nación"),
+    # Sin bancada propia: no es oficialismo ni oposición (config.py) y se pinta
+    # con el gris de respaldo del tablero.
+    "grupo-mixto": ("GM", "Grupo Mixto"),
 }
 
 

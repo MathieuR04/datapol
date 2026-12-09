@@ -878,7 +878,7 @@
   "genero": "femenino",
   "condicion": "en-ejercicio",
   "perfil": "https://diputados.congreso.gob.pe/diputado/uribe-saenz-romina-alejandra/",
-  "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Uribe-Saenz-Romina.png",
+  "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Uribe-Saenz-Romina-1.png",
   "foto": "fotos/diputados/uribe-saenz-romina-alejandra.jpg"
  },
  {
@@ -1346,7 +1346,7 @@
   "genero": "masculino",
   "condicion": "en-ejercicio",
   "perfil": "https://diputados.congreso.gob.pe/diputado/castro-cruz-javier-alejandro/",
-  "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Castro-Cruz-Javier-1.png",
+  "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Castro_Cruz_Javier_Alejandro.png",
   "foto": "fotos/diputados/castro-cruz-javier-alejandro.jpg"
  },
  {
@@ -2138,7 +2138,7 @@
   "genero": "masculino",
   "condicion": "en-ejercicio",
   "perfil": "https://diputados.congreso.gob.pe/diputado/aranda-vasquez-christian/",
-  "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Christian-Aranda-Vasquez.jpg",
+  "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/christian-aranda-Vasquez.png",
   "foto": "fotos/diputados/aranda-vasquez-christian.jpg"
  },
  {
@@ -2421,7 +2421,7 @@
   "clave": "ALCORTA SUERO MARIA LOURDES PIA LUISA",
   "grupo": "RP",
   "grupo_nombre": "Renovación Popular",
-  "partido": null,
+  "partido": "renovacion-popular",
   "distrito": "nacional-distrito-unico",
   "genero": null,
   "condicion": null,
@@ -2907,10 +2907,10 @@
   "clave": "DEL AGUILA CARDENAS JUAN CARLOS",
   "grupo": "FP",
   "grupo_nombre": "Fuerza Popular",
-  "partido": null,
+  "partido": "fuerza-popular",
   "distrito": "loreto",
-  "genero": null,
-  "condicion": null,
+  "genero": "masculino",
+  "condicion": "en-ejercicio",
   "perfil": "https://senado.congreso.gob.pe/senador/del-aguila-cardenas-juan-carlos/",
   "foto_url": "https://senado.congreso.gob.pe/wp-content/uploads/2026/07/Del-Aguila-Cardenas-Juan-1.png",
   "foto": "fotos/senado/del-aguila-cardenas-juan-carlos.jpg"
@@ -3247,8 +3247,8 @@
   "apellidos": "Gavidia Rodríguez",
   "nombres": "Jorge Octavio",
   "clave": "GAVIDIA RODRIGUEZ JORGE OCTAVIO",
-  "grupo": "PBG",
-  "grupo_nombre": "Partido del Buen Gobierno",
+  "grupo": "GM",
+  "grupo_nombre": "Grupo Mixto",
   "partido": "partido-del-buen-gobierno",
   "distrito": "nacional-distrito-unico",
   "genero": "masculino",
