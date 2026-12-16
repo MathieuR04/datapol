@@ -44,6 +44,12 @@ API = {
 
 # slug de la taxonomía → código de bancada impreso en los PDF de votación.
 # El Senado imprime a veces OBRAS en vez de PCO; el parser lo normaliza.
+# Erratas del sitio oficial que no deben llegar al tablero (título WordPress → correcto).
+# 2026-12-16: diputados.congreso.gob.pe publicó «Abensuro Pinasco, Jaimesss Américo».
+NOMBRES_CORREGIDOS = {
+    "Abensuro Pinasco, Jaimesss Américo": "Abensur Pinasco, Jaime Américo",
+}
+
 GRUPOS = {
     "fuerza-popular": ("FP", "Fuerza Popular"),
     "juntos-por-el-peru": ("JP", "Juntos por el Perú"),
@@ -88,6 +94,7 @@ def miembros(camara: str) -> list[dict]:
     for x in out:
         cl = x.get("class_list") or []
         titulo = html_lib.unescape(x["title"]["rendered"]).strip()
+        titulo = NOMBRES_CORREGIDOS.get(titulo, titulo)
         apellidos, _, nombres = titulo.partition(",")
         g = taxo(cl, "grupo_parlamentario")
         cod, gnombre = GRUPOS.get(g, (None, g))

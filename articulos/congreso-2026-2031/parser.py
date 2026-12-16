@@ -575,6 +575,17 @@ def parse_constancia(gray, words, geom: dict, gg: dict | None, scale: float,
     y1 = int(foot.top.min() - 5 * scale) if len(foot) else gray.shape[0] - int(80 * scale)
     if y1 - y0 < 30 * scale:
         return ""
+    # Desde que las actas se firman digitalmente (fines de octubre) ya no hay
+    # sello a la izquierda y el párrafo arranca antes de la columna de bancadas:
+    # se corre el borde hasta la primera palabra de prosa, pero nunca sobre la
+    # columna de cifras del cuadro «Resultado de».
+    banda = words[(words.cy > y0) & (words.cy < y1) & (words.left < x0)]
+    cifras = banda[banda.text.str.fullmatch(r"\d{1,3}")]
+    tope = int((cifras.left + cifras.width).max() + 8 * scale) if len(cifras) else 0
+    prosa = banda[(banda.left >= tope)
+                  & banda.text.str.fullmatch(r"[A-ZÁÉÍÓÚÑ]?[a-záéíóúñü]{2,}[,.;]?")]
+    if len(prosa) >= 2:
+        x0 = max(tope, int(prosa.left.min() - 6 * scale))
     text = pytesseract.image_to_string(gray[y0:y1, x0:], lang=lang, config="--psm 6")
     text = re.split(r"Firmado digitalmente", text)[0]
     text = re.sub(r"\s+", " ", text.replace("-\n", "")).strip()

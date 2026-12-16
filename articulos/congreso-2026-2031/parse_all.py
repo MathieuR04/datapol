@@ -55,19 +55,29 @@ def run(force: bool = False, jobs: int = 4) -> pd.DataFrame:
         print(f"  {len(meta)} págs, {len(v)} votaciones, {ok}/{len(v)} validadas", flush=True)
 
     # ── consolidar ──
+    # Un PDF del Pleno del Congreso puede llamarse igual que uno del Senado o de
+    # Diputados (17/11/2026: «Asistencias_y_votaciones_sesion_del_17_11_2026_vb»
+    # en los dos sitios, con votaciones distintas). Como vote_id = pdf:página,
+    # el del Congreso se publica con prefijo «PLENO-» para que no se mezclen.
+    camaras_por_stem: dict[str, set] = {}
+    for m in manifest:
+        camaras_por_stem.setdefault(Path(m["archivo"]).stem, set()).add(m["camara"])
     votos, paginas = [], []
     for m in manifest:
         stem = Path(m["archivo"]).stem
         base = CACHE / m["camara"] / stem
+        sid = (f"PLENO-{stem}" if m["camara"] == "congreso" and len(camaras_por_stem[stem]) > 1
+               else stem)
+        ren = (lambda x: x.replace(f"{stem}:", f"{sid}:") if isinstance(x, str) else x)
         if not base.with_suffix(".json").exists():
             continue
         meta = json.loads(base.with_suffix(".json").read_text(encoding="utf-8"))
         for p in meta["paginas"]:
             paginas.append({
                 # PDF del Pleno del Congreso: cada página dice de qué cámara es
-                "camara": p.get("camara") or m["camara"], "pdf": stem,
+                "camara": p.get("camara") or m["camara"], "pdf": sid,
                 "fecha_sesion": m["fecha"], "formato": p.get("formato", ""),
-                "conjunta": p.get("conjunta", ""),
+                "conjunta": ren(p.get("conjunta", "")),
                 "orden_sesion": m["orden"], "url": m["url"], "pagina": p["page"],
                 "tipo": p["kind"], "fecha": p["date"], "hora": p["time"],
                 "asunto": p["asunto"], "validacion": p["validacion"],
@@ -81,10 +91,20 @@ def run(force: bool = False, jobs: int = 4) -> pd.DataFrame:
             except pd.errors.EmptyDataError:
                 continue
             d["fecha_sesion"], d["url"] = m["fecha"], m["url"]
+            if sid != stem:
+                d["pdf"] = sid
+                d["vote_id"] = d.vote_id.map(ren)
+                if "conjunta" in d:
+                    d["conjunta"] = d.conjunta.map(ren)
             votos.append(d)
     pg = pd.DataFrame(paginas)
     pg.to_csv(DATA / "paginas.csv", index=False)
     vt = pd.concat(votos, ignore_index=True) if votos else pd.DataFrame()
+    # El nombre sale del padrón vigente, no del que había al hacer el OCR
+    # (la caché guarda el de ese momento, erratas del sitio incluidas).
+    if len(vt):
+        nombres = {m["id"]: m["nombre"] for m in roster}
+        vt["nombre"] = vt.miembro_id.map(nombres).fillna(vt.nombre)
     # Votos corregidos a mano contra la imagen (celdas que el OCR no lee).
     corr = DATA / "correcciones.csv"
     if corr.exists() and len(vt):

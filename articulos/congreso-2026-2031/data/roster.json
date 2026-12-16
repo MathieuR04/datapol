@@ -336,7 +336,7 @@
   "partido": "partido-civico-obras",
   "distrito": "piura",
   "genero": "masculino",
-  "condicion": "electo",
+  "condicion": "en-ejercicio",
   "perfil": "https://diputados.congreso.gob.pe/diputado/albanil-carmona-henry-antonio/",
   "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Albanil-Carmona-Henry-Antonio.png",
   "foto": "fotos/diputados/albanil-carmona-henry-antonio.jpg"
@@ -1328,7 +1328,7 @@
   "genero": "femenino",
   "condicion": "en-ejercicio",
   "perfil": "https://diputados.congreso.gob.pe/diputado/takayama-jimenez-liliana-milagros/",
-  "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Takayama-Jimenez-Liliana-Milagros.png",
+  "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Takayama_Jimenes_Liliana_Milagros.png",
   "foto": "fotos/diputados/takayama-jimenez-liliana-milagros.jpg"
  },
  {
@@ -1848,7 +1848,7 @@
   "partido": "partido-del-buen-gobierno",
   "distrito": "callao",
   "genero": "masculino",
-  "condicion": "electo",
+  "condicion": "en-ejercicio",
   "perfil": "https://diputados.congreso.gob.pe/diputado/garcia-huby-fernando-alberto/",
   "foto_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Garcia-Huby-Fernando-1.png",
   "foto": "fotos/diputados/garcia-huby-fernando-alberto.jpg"
